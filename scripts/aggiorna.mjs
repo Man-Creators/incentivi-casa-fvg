@@ -21,6 +21,9 @@ const PAROLE_CASA = [
 const PAROLE_INCENTIVO = ["contribut", "bando", "bandi", "incentiv", "bonus", "agevol", "detrazion", "fondo", "domand", "garanzi", "graduatori", "finanziament"];
 
 const NEWS_QUERIES = [
+  // il sito della Regione blocca i server di GitHub: lo leggiamo tramite l'indice di Google News
+  "site:regione.fvg.it casa contributi",
+  "site:regione.fvg.it bando abitazione",
   '"Friuli Venezia Giulia" contributi casa',
   "Regione FVG bando prima casa",
   "Regione FVG contributi ristrutturazione",
@@ -46,13 +49,17 @@ const parlaDiCasa = (t) => { const s = t.toLowerCase(); return PAROLE_CASA.some(
 const parlaDiIncentivi = (t) => { const s = t.toLowerCase(); return PAROLE_INCENTIVO.some((p) => s.includes(p)); };
 
 // Prima prova con fetch; se fallisce (es. certificati del sito incompleti) riprova con curl.
-async function scarica(url, ms = 25000) {
+const hostMorti = new Set();
+async function scarica(url, ms = 12000) {
+  const host = new URL(url).host;
+  if (hostMorti.has(host)) throw new Error("host non raggiungibile in questo giro");
   try { return await scaricaFetch(url, ms); }
   catch (e1) {
     try {
       const { stdout } = await run("curl", ["-sSL", "--fail", "--compressed", "--max-time", String(ms / 1000), "-A", UA, "-H", "Accept-Language: it-IT,it;q=0.9", url], { maxBuffer: 20e6 });
       return stdout;
     } catch (e2) {
+      if (/timed out|TIMEOUT/i.test(String(e2.stderr || e2.message) + (e1.cause?.code || ""))) hostMorti.add(host);
       const causa = e1.cause ? ` (${e1.cause.code || e1.cause.message})` : "";
       throw new Error(`${e1.message}${causa}; curl: ${String(e2.stderr || e2.message).trim().slice(0, 120)}`);
     }
@@ -88,8 +95,9 @@ async function notizie(fonti) {
         const link = get("link");
         const data = get("pubDate");
         if (!titolo || !link) continue;
-        if (!(parlaDiCasa(titolo) && parlaDiIncentivi(titolo))) continue;
-        out.push({ titolo, link, fonte: fonte || "Google News", data: data ? new Date(data).toISOString() : null, tipo: "notizia" });
+        if (!(parlaDiCasa(titolo) && (parlaDiIncentivi(titolo) || q.startsWith("site:")))) continue;
+        const daRegione = /regione\.fvg\.it|Regione Friuli|Regione Autonoma Friuli/i.test(fonte);
+        out.push({ titolo, link, fonte: fonte || "Google News", data: data ? new Date(data).toISOString() : null, tipo: daRegione ? "regione" : "notizia" });
       }
       fonti.push({ nome: `Notizie: ${q}`, ok: true });
     } catch (e) {
