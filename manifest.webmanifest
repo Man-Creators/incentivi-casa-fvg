@@ -1,0 +1,16 @@
+{
+  "name": "Incentivi Casa FVG",
+  "short_name": "Incentivi Casa",
+  "description": "Bandi, contributi e bonus per comprare o ristrutturare casa in Friuli Venezia Giulia",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0b4f8a",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

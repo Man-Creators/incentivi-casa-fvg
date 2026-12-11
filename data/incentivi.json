@@ -1,0 +1,345 @@
+{
+  "verificato_il": "2026-12-11",
+  "nota": "Schede compilate a mano dalle fonti ufficiali e dalla stampa specializzata. Importi e scadenze cambiano: controlla sempre la pagina ufficiale prima di fare domanda.",
+  "incentivi": [
+    {
+      "id": "fvg-prima-casa",
+      "titolo": "Contributo prima casa (edilizia agevolata)",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["acquisto", "ristrutturazione"],
+      "stato": "aperto",
+      "importo": "Da 7.000 € a 17.500 €, +4.500 € se under 36",
+      "anteprima": "Contributo a fondo perduto per comprare, costruire o recuperare la prima casa. Importi più alti nei comuni montani.",
+      "dettagli": [
+        "Acquisto con contestuale recupero: 12.000 € (17.500 € nei comuni interamente montani)",
+        "Acquisto, nuova costruzione o ristrutturazione: 10.500 € (15.500 € in montagna)",
+        "Manutenzione straordinaria e interventi integrati: 7.000 € (10.500 € in montagna)",
+        "Maggiorazione +4.500 € per under 36 oppure +2.500 € per fragilità sociale o economica (non cumulabili)",
+        "Spesa minima 35.000 € (21.000 € per manutenzione straordinaria); per acquisto e nuova costruzione costo massimo 200.000 €"
+      ],
+      "requisiti": [
+        "ISEE non superiore a 30.000 € (con almeno 5.000 € di redditi propri nell'ISE)",
+        "Residenza in FVG per almeno 5 degli ultimi 8 anni",
+        "Nessuna altra casa di proprietà (nemmeno in nuda proprietà o usufrutto) da almeno 2 anni, per tutto il nucleo",
+        "Nessun contributo prima casa negli ultimi 15 anni",
+        "Superficie catastale massima 120 m² (acquisto, nuova costruzione) o 150 m² (recupero)"
+      ],
+      "come": "La domanda va presentata PRIMA dell'acquisto o dell'inizio lavori, tramite le banche convenzionate. Pratica gestita da Banca Mediocredito FVG.",
+      "scadenza": "Sportello aperto tutto l'anno (fino a esaurimento fondi)",
+      "regole": { "obiettivi": ["acquisto", "ristrutturazione"], "isee_max": 30000, "residenza_min": 5, "prima_casa": true },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA8/"
+    },
+    {
+      "id": "fvg-giovani-madri",
+      "titolo": "Prima casa per giovani madri",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["acquisto", "famiglia"],
+      "stato": "aperto",
+      "importo": "50% del prezzo, fino a 40.000 €",
+      "anteprima": "Novità 2026: contributo a fondo perduto per l'acquisto della prima casa da parte di mamme under 30 con figli nati o adottati dal 2026.",
+      "dettagli": [
+        "Fino al 50% del prezzo di acquisto, massimo 40.000 €",
+        "Immobile di valore non superiore a 200.000 €",
+        "Acquisto tra 9 mesi prima e 12 mesi dopo la nascita o l'adozione",
+        "Il venditore non può essere coniuge o parente entro il 2° grado",
+        "Obbligo di mantenere la residenza nella casa per 5 anni"
+      ],
+      "requisiti": [
+        "Figlio nato o adottato dal 1° gennaio 2026",
+        "Madre con meno di 30 anni (il limite scende negli anni successivi)",
+        "ISEE fino a 35.000 € e Carta Famiglia valida",
+        "Residenza in FVG da almeno 12 mesi",
+        "Lavoro o percorso di formazione in corso"
+      ],
+      "come": "Domanda online sul portale Istanze OnLine della Regione (SPID o CIE).",
+      "scadenza": "Entro 12 mesi dalla nascita o adozione (termine perentorio)",
+      "regole": { "obiettivi": ["acquisto"], "isee_max": 35000, "residenza_min": 1, "eta_max": 29, "figli_2026": true },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/politiche-famiglia/"
+    },
+    {
+      "id": "fvg-garanzia-mutuo",
+      "titolo": "Garanzia regionale sul mutuo prima casa",
+      "ente": "Regione FVG + banche convenzionate",
+      "ambito": "FVG",
+      "categorie": ["mutuo", "acquisto"],
+      "stato": "aperto",
+      "importo": "Garanzia fino a 42.500 €",
+      "anteprima": "La Regione fa da garante sulla parte di mutuo che supera l'80% del valore della casa: aiuta chi non ha l'anticipo.",
+      "dettagli": [
+        "Copre la quota di mutuo oltre l'80% del valore dell'immobile",
+        "Importo garantito fino a 42.500 €",
+        "Si chiede direttamente in banca insieme al mutuo"
+      ],
+      "requisiti": [
+        "Residenza in FVG da almeno 24 mesi",
+        "Mutuo per l'acquisto della prima casa presso una banca convenzionata"
+      ],
+      "come": "Chiedi alla tua banca se è convenzionata con la Regione per la garanzia integrativa.",
+      "scadenza": "Sempre attiva",
+      "regole": { "obiettivi": ["acquisto"], "residenza_min": 2, "prima_casa": true },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "fvg-ere-50",
+      "titolo": "Efficientamento energetico (lavori già fatti)",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["energia", "ristrutturazione"],
+      "stato": "aperto",
+      "importo": "50%, fino a 12.000 € per tipo di lavoro",
+      "anteprima": "Rimborso del 50% su serramenti, cappotto e isolamento del tetto, senza limite di ISEE. Si chiede a lavori finiti e pagati.",
+      "dettagli": [
+        "Serramenti: fino a 12.000 € (costo riconosciuto max 1.500 €/m²)",
+        "Isolamento dell'involucro (cappotto): fino a 12.000 €",
+        "Isolamento della copertura: fino a 12.000 € (max 200 €/m²)",
+        "Spese sostenute dal 1° gennaio 2025"
+      ],
+      "requisiti": [
+        "Persone fisiche proprietarie, senza limite di ISEE",
+        "APE (attestato di prestazione energetica) fatto PRIMA dei lavori",
+        "Comunicazione ENEA entro 90 giorni dalla fine dei lavori"
+      ],
+      "come": "Domanda online a lavori conclusi e pagati: se la presenti prima, viene revocata.",
+      "scadenza": "Aperto fino a esaurimento fondi (verifica sulla pagina ufficiale)",
+      "regole": { "obiettivi": ["energia", "ristrutturazione"] },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "fvg-ere-75",
+      "titolo": "Efficientamento energetico ISEE basso (75%)",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["energia", "ristrutturazione"],
+      "stato": "chiuso",
+      "importo": "Fino al 75% della spesa",
+      "anteprima": "Bando per ISEE fino a 25.000 € su lavori da fare (serramenti, cappotto, tetto, fotovoltaico, accumulo, solare termico). Chiuso a novembre 2025.",
+      "dettagli": [
+        "Copriva fino al 75% delle spese, con possibile anticipo tramite fideiussione",
+        "Le domande già presentate e non finanziate vengono coperte con fondi 2026 e successivi"
+      ],
+      "requisiti": ["ISEE fino a 25.000 €"],
+      "come": "Al momento non si possono presentare nuove domande. Tienilo d'occhio per una possibile riapertura.",
+      "scadenza": "Chiuso il 4 novembre 2025",
+      "regole": { "obiettivi": ["energia"], "isee_max": 25000 },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "fvg-ristrutturazione-lr8",
+      "titolo": "Contributo ristrutturazione (L.R. 8/2025)",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["ristrutturazione"],
+      "stato": "in-attesa",
+      "importo": "50% della spesa, fino a 60.000 €",
+      "anteprima": "Il grande bando regionale per ristrutturare la prima casa o una casa da affittare a canone concordato. Domande chiuse, nel 2026 si scorre la graduatoria: da monitorare per la riapertura.",
+      "dettagli": [
+        "50% delle spese fino a 60.000 € per prima casa o alloggio a canone concordato",
+        "+20.000 € per ogni unità in più (massimo tre)",
+        "Nel 2026 stanziati oltre 24 milioni per scorrere la graduatoria",
+        "Alla riapertura i lavori dovranno iniziare DOPO la domanda"
+      ],
+      "requisiti": [
+        "Residenti in FVG proprietari o titolari di diritti reali",
+        "Punteggio più alto con ISEE fino a 25.000 €, under 36, famiglie numerose o persone con disabilità"
+      ],
+      "come": "Domande chiuse il 6 ottobre 2025. Se riapre, comparirà nelle Novità dell'app.",
+      "scadenza": "Chiuso, possibile riapertura",
+      "regole": { "obiettivi": ["ristrutturazione"], "residenza_min": 0 },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "fvg-fotovoltaico",
+      "titolo": "Fotovoltaico e batterie di accumulo",
+      "ente": "Regione FVG",
+      "ambito": "FVG",
+      "categorie": ["energia"],
+      "stato": "in-attesa",
+      "importo": "40%, fino a 7.200 € + 5.424 € accumulo",
+      "anteprima": "Contributo per impianti fotovoltaici e batterie già installati. Le domande 2026 si sono chiuse il 15 settembre: di solito il bando viene riaperto ogni anno.",
+      "dettagli": [
+        "Fotovoltaico da almeno 800 W: fino a 7.200 €",
+        "Sistema di accumulo: fino a 5.424 €",
+        "90 milioni stanziati nel 2026"
+      ],
+      "requisiti": ["Persone fisiche", "Impianto già ultimato al momento della domanda"],
+      "come": "Domanda online a impianto completato (L.R. 1/2023 sulle fonti rinnovabili).",
+      "scadenza": "Domande 2026 chiuse il 15 settembre 2026",
+      "regole": { "obiettivi": ["energia"] },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA24/"
+    },
+    {
+      "id": "fvg-affitto",
+      "titolo": "Sostegno all'affitto",
+      "ente": "Comuni del FVG con fondi regionali",
+      "ambito": "FVG",
+      "categorie": ["affitto"],
+      "stato": "periodico",
+      "importo": "Variabile in base al Comune e all'ISEE",
+      "anteprima": "Contributo per pagare il canone di locazione. Ogni Comune pubblica il suo bando, di solito una volta l'anno.",
+      "dettagli": [
+        "Contributo calcolato sull'incidenza dell'affitto rispetto al reddito",
+        "Bando pubblicato dal Comune di residenza"
+      ],
+      "requisiti": ["Contratto di affitto registrato", "ISEE entro le soglie del bando comunale", "Residenza nel Comune"],
+      "come": "Controlla il sito del tuo Comune o chiedi all'Ufficio casa / servizi sociali.",
+      "scadenza": "Annuale, data decisa dal Comune",
+      "regole": { "obiettivi": ["affitto"] },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "fvg-ater",
+      "titolo": "Case ATER (edilizia sovvenzionata)",
+      "ente": "ATER Trieste, Udine, Pordenone, Gorizia, Alto Friuli",
+      "ambito": "FVG",
+      "categorie": ["affitto"],
+      "stato": "periodico",
+      "importo": "Alloggio a canone ridotto",
+      "anteprima": "Alloggi pubblici in affitto a canone calmierato. Le ATER pubblicano bandi periodici per entrare in graduatoria.",
+      "dettagli": ["Canone calcolato sul reddito del nucleo", "Bandi per area provinciale"],
+      "requisiti": ["Requisiti di reddito e residenza fissati dal bando"],
+      "come": "Controlla il sito dell'ATER della tua zona.",
+      "scadenza": "Bandi periodici",
+      "regole": { "obiettivi": ["affitto"] },
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+    },
+    {
+      "id": "it-bonus-ristrutturazione",
+      "titolo": "Bonus ristrutturazione (detrazione)",
+      "ente": "Stato, Agenzia delle Entrate",
+      "ambito": "Italia",
+      "categorie": ["ristrutturazione"],
+      "stato": "aperto",
+      "importo": "Detrazione 50% prima casa, 36% altre case",
+      "anteprima": "Recuperi in 10 anni dalle tasse metà di quanto spendi per ristrutturare la casa in cui vivi, fino a 96.000 € di spesa.",
+      "dettagli": [
+        "2026: 50% sull'abitazione principale, 36% sulle seconde case, tetto 96.000 € per unità",
+        "2027: la manovra in discussione in Parlamento conferma 50% e 36%",
+        "Non ammesse le caldaie solo a combustibili fossili",
+        "Pagamento con bonifico parlante"
+      ],
+      "requisiti": ["Proprietario o titolare di diritto reale (es. usufrutto) che paga i lavori", "Per il 50%: deve essere la tua abitazione principale"],
+      "come": "Paghi con bonifico parlante e porti la detrazione nella dichiarazione dei redditi.",
+      "scadenza": "Spese 2026 confermate; 2027 in approvazione con la Legge di bilancio",
+      "regole": { "obiettivi": ["ristrutturazione"] },
+      "link": "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni"
+    },
+    {
+      "id": "it-ecobonus",
+      "titolo": "Ecobonus (risparmio energetico)",
+      "ente": "Stato, Agenzia delle Entrate / ENEA",
+      "ambito": "Italia",
+      "categorie": ["energia"],
+      "stato": "aperto",
+      "importo": "Detrazione 50% prima casa, 36% altre case",
+      "anteprima": "Detrazione per cappotto, infissi, pompe di calore, solare termico e altri lavori che riducono i consumi.",
+      "dettagli": [
+        "Stesse aliquote del bonus ristrutturazione (50% / 36%)",
+        "Per il 2027 la manovra propone un tetto unico di 96.000 € per unità",
+        "Serve la comunicazione all'ENEA entro 90 giorni dalla fine lavori"
+      ],
+      "requisiti": ["Immobile esistente", "Lavori che migliorano l'efficienza energetica"],
+      "come": "Bonifico parlante, asseverazioni del tecnico se richieste, invio ENEA.",
+      "scadenza": "Spese 2026 confermate; 2027 in approvazione",
+      "regole": { "obiettivi": ["energia", "ristrutturazione"] },
+      "link": "https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html"
+    },
+    {
+      "id": "it-sismabonus",
+      "titolo": "Sismabonus",
+      "ente": "Stato, Agenzia delle Entrate",
+      "ambito": "Italia",
+      "categorie": ["ristrutturazione"],
+      "stato": "aperto",
+      "importo": "Detrazione 50% prima casa, 36% altre",
+      "anteprima": "Detrazione per i lavori di messa in sicurezza antisismica. Il FVG è in buona parte zona sismica, quindi può essere utile.",
+      "dettagli": ["Tetto 96.000 € per unità immobiliare", "Nei condomini il tetto si moltiplica per il numero di unità"],
+      "requisiti": ["Edifici in zona sismica 1, 2 o 3"],
+      "come": "Serve un progetto e asseverazione di un tecnico strutturista.",
+      "scadenza": "2026 confermato; 2027 in approvazione",
+      "regole": { "obiettivi": ["ristrutturazione"] },
+      "link": "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni"
+    },
+    {
+      "id": "it-bonus-mobili",
+      "titolo": "Bonus mobili",
+      "ente": "Stato, Agenzia delle Entrate",
+      "ambito": "Italia",
+      "categorie": ["ristrutturazione"],
+      "stato": "aperto",
+      "importo": "Detrazione 50% su max 5.000 €",
+      "anteprima": "Se ristrutturi, puoi detrarre metà della spesa per arredare la casa.",
+      "dettagli": [
+        "Solo collegato a lavori di ristrutturazione agevolati",
+        "Nel 2027 (proposta) esclusi i grandi elettrodomestici, che avranno un fondo a parte"
+      ],
+      "requisiti": ["Avere in corso un intervento con bonus ristrutturazione"],
+      "come": "Pagamento con carta o bonifico, detrazione in 10 anni.",
+      "scadenza": "2026 confermato; 2027 in approvazione",
+      "regole": { "obiettivi": ["ristrutturazione"] },
+      "link": "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni"
+    },
+    {
+      "id": "it-conto-termico",
+      "titolo": "Conto Termico 3.0",
+      "ente": "GSE",
+      "ambito": "Italia",
+      "categorie": ["energia"],
+      "stato": "aperto",
+      "importo": "Contributo diretto, non detrazione",
+      "anteprima": "Il GSE ti rimborsa direttamente (sul conto, non in tasse) una parte della spesa per pompe di calore, solare termico, caldaie a biomassa e altri impianti efficienti.",
+      "dettagli": [
+        "Rimborso in genere in un'unica rata per importi piccoli",
+        "Non cumulabile con le detrazioni fiscali sullo stesso intervento",
+        "Utile per chi ha poca capienza fiscale (redditi bassi)"
+      ],
+      "requisiti": ["Sostituzione di impianti esistenti con tecnologie efficienti", "Prodotti presenti nei cataloghi GSE"],
+      "come": "Domanda sul Portaltermico del GSE, spesso gestita dall'installatore.",
+      "scadenza": "Sportello aperto",
+      "regole": { "obiettivi": ["energia"] },
+      "link": "https://www.gse.it/servizi-per-te/efficienza-energetica/conto-termico"
+    },
+    {
+      "id": "it-fondo-garanzia-consap",
+      "titolo": "Fondo garanzia mutuo prima casa (Consap)",
+      "ente": "Stato, Consap",
+      "ambito": "Italia",
+      "categorie": ["mutuo", "acquisto"],
+      "stato": "aperto",
+      "importo": "Garanzia fino all'80% del mutuo",
+      "anteprima": "Lo Stato garantisce il tuo mutuo: con la garanzia all'80% le banche possono finanziare fino al 100% del prezzo. Prioritario per under 36 e giovani coppie.",
+      "dettagli": [
+        "Garanzia 50% per tutti, fino all'80% per categorie prioritarie (under 36, giovani coppie, genitori soli, inquilini di case popolari)",
+        "Mutuo massimo 250.000 €",
+        "Fino al 90% per famiglie numerose (proposta in manovra)",
+        "La manovra 2027 in discussione proroga il fondo fino al 31 dicembre 2029"
+      ],
+      "requisiti": ["Prima casa, non di lusso", "Per l'80%: ISEE fino a 40.000 € e mutuo oltre l'80% del prezzo"],
+      "come": "Si chiede in banca insieme al mutuo.",
+      "scadenza": "Attivo (proroga al 2029 in approvazione)",
+      "regole": { "obiettivi": ["acquisto"], "isee_max": 40000, "prima_casa": true },
+      "link": "https://www.consap.it/fondo-prima-casa/"
+    },
+    {
+      "id": "it-agevolazioni-prima-casa",
+      "titolo": "Agevolazioni fiscali prima casa",
+      "ente": "Stato, Agenzia delle Entrate",
+      "ambito": "Italia",
+      "categorie": ["acquisto"],
+      "stato": "aperto",
+      "importo": "Imposta di registro 2% invece del 9%, IVA 4%",
+      "anteprima": "Quando compri la prima casa paghi meno imposte: registro al 2% da privato oppure IVA al 4% da impresa.",
+      "dettagli": [
+        "Da privato: registro 2% sul valore catastale, ipotecaria e catastale fisse 50 €",
+        "Da impresa: IVA 4%",
+        "Credito d'imposta se vendi e ricompri entro un anno"
+      ],
+      "requisiti": ["Residenza nel Comune entro 18 mesi", "Nessuna altra casa nello stesso Comune", "Non aver già usato l'agevolazione (salvo vendita)"],
+      "come": "Lo dichiari dal notaio nell'atto di acquisto.",
+      "scadenza": "Sempre attiva",
+      "regole": { "obiettivi": ["acquisto"], "prima_casa": true },
+      "link": "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni"
+    }
+  ]
+}

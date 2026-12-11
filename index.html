@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Incentivi Casa FVG</title>
+  <meta name="description" content="Bandi, contributi e bonus per comprare o ristrutturare casa in Friuli Venezia Giulia, sempre aggiornati.">
+  <meta name="theme-color" content="#0b4f8a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="brand">
+        <img src="icons/icon-192.png" alt="" width="36" height="36">
+        <div>
+          <h1>Incentivi Casa FVG</h1>
+          <p id="stato-agg" class="sub">Caricamento…</p>
+        </div>
+      </div>
+      <button id="btn-aggiorna" class="btn-aggiorna" type="button" aria-label="Aggiorna">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.65 6.35A7.95 7.95 0 0 0 12 4a8 8 0 1 0 7.73 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z"/></svg>
+        <span>Aggiorna</span>
+      </button>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="incentivi" class="attivo">Incentivi</button>
+      <button role="tab" data-tab="novita">Novità <span id="badge-novita" class="badge" hidden></span></button>
+      <button role="tab" data-tab="trova">Trova i tuoi</button>
+      <button role="tab" data-tab="guida">Guida</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INCENTIVI -->
+    <section id="tab-incentivi" class="tab attivo">
+      <div class="filtri">
+        <input id="cerca" type="search" placeholder="Cerca: prima casa, fotovoltaico, mutuo…" autocomplete="off">
+        <div class="chips" id="chips-cat">
+          <button class="chip attivo" data-cat="tutti">Tutti</button>
+          <button class="chip" data-cat="acquisto">Comprare</button>
+          <button class="chip" data-cat="ristrutturazione">Ristrutturare</button>
+          <button class="chip" data-cat="energia">Energia</button>
+          <button class="chip" data-cat="mutuo">Mutuo</button>
+          <button class="chip" data-cat="affitto">Affitto</button>
+          <button class="chip" data-cat="preferiti">★ Salvati</button>
+        </div>
+        <div class="chips piccoli" id="chips-filtri">
+          <label><input type="checkbox" id="solo-aperti"> Solo aperti</label>
+          <select id="ambito" aria-label="Ambito">
+            <option value="tutti">FVG + Italia</option>
+            <option value="FVG">Solo Regione FVG</option>
+            <option value="Italia">Solo nazionali</option>
+          </select>
+        </div>
+      </div>
+      <p id="conta" class="conta"></p>
+      <div id="lista" class="griglia"></div>
+      <p class="nota" id="nota-dati"></p>
+    </section>
+
+    <!-- NOVITA -->
+    <section id="tab-novita" class="tab">
+      <div class="box-info">
+        <strong>Come funziona:</strong> tre volte al giorno un controllo automatico legge le pagine della Regione FVG e le notizie, e raccoglie qui tutto quello che parla di contributi per la casa. Le voci comparse da poco hanno l'etichetta <span class="pill nuovo">Nuovo</span>.
+      </div>
+      <div id="avvisi-pagine"></div>
+      <div class="chips" id="chips-nov">
+        <button class="chip attivo" data-tipo="tutti">Tutto</button>
+        <button class="chip" data-tipo="regione">Pagine Regione</button>
+        <button class="chip" data-tipo="notizia">Notizie</button>
+      </div>
+      <div id="lista-novita" class="lista-novita"></div>
+      <details class="fonti">
+        <summary>Fonti controllate</summary>
+        <ul id="lista-fonti"></ul>
+      </details>
+    </section>
+
+    <!-- TROVA -->
+    <section id="tab-trova" class="tab">
+      <div class="box-info">Rispondi a poche domande e ti mostro gli incentivi più adatti. È un'indicazione, non una verifica ufficiale: niente viene salvato o inviato.</div>
+      <form id="form-trova" class="form-trova">
+        <fieldset>
+          <legend>Cosa vuoi fare?</legend>
+          <div class="opzioni">
+            <label><input type="checkbox" name="obiettivo" value="acquisto" checked> Comprare casa</label>
+            <label><input type="checkbox" name="obiettivo" value="ristrutturazione"> Ristrutturare</label>
+            <label><input type="checkbox" name="obiettivo" value="energia"> Risparmio energetico / fotovoltaico</label>
+            <label><input type="checkbox" name="obiettivo" value="affitto"> Affitto</label>
+          </div>
+        </fieldset>
+        <div class="campi">
+          <label>Età del richiedente <input type="number" name="eta" min="18" max="99" inputmode="numeric" placeholder="es. 32"></label>
+          <label>ISEE (€) <input type="number" name="isee" min="0" step="500" inputmode="numeric" placeholder="es. 24000"></label>
+          <label>Anni di residenza in FVG <input type="number" name="residenza" min="0" max="99" inputmode="numeric" placeholder="es. 6"></label>
+        </div>
+        <div class="opzioni">
+          <label><input type="checkbox" name="prima_casa" checked> Sarà la prima casa (non ho altre case)</label>
+          <label><input type="checkbox" name="figli_2026"> Ho un figlio nato o adottato dal 2026</label>
+          <label><input type="checkbox" name="montano"> La casa è in un comune montano</label>
+        </div>
+        <button class="btn-primario" type="submit">Mostra i miei incentivi</button>
+      </form>
+      <div id="risultati-trova"></div>
+    </section>
+
+    <!-- GUIDA -->
+    <section id="tab-guida" class="tab">
+      <div class="guida">
+        <h2>I passi da fare</h2>
+        <ol class="passi">
+          <li><strong>Fai l'ISEE</strong> gratis al CAF o online sul sito INPS: quasi tutti i contributi regionali lo chiedono.</li>
+          <li><strong>Attiva SPID o CIE</strong>: servono per le domande online della Regione (Istanze OnLine).</li>
+          <li><strong>Controlla il momento giusto</strong>: alcuni contributi vanno chiesti <em>prima</em> di comprare o iniziare i lavori (prima casa), altri <em>dopo</em> (efficientamento, fotovoltaico).</li>
+          <li><strong>Per i lavori energetici</strong> fai fare l'APE prima dei lavori e invia la pratica ENEA entro 90 giorni dalla fine.</li>
+          <li><strong>Paga con bonifico parlante</strong> per le detrazioni fiscali e conserva fatture e ricevute.</li>
+          <li><strong>Somma gli aiuti</strong>: spesso un contributo regionale si può unire a una detrazione statale o alla garanzia sul mutuo. Chiedi al tecnico o al CAF cosa è cumulabile.</li>
+        </ol>
+
+        <h2>Parole utili</h2>
+        <dl class="glossario">
+          <dt>ISEE</dt><dd>Indicatore della situazione economica della famiglia. Si calcola con la DSU al CAF o sul sito INPS.</dd>
+          <dt>Fondo perduto</dt><dd>Soldi che ricevi e non devi restituire.</dd>
+          <dt>Detrazione</dt><dd>Parte della spesa che recuperi pagando meno tasse, di solito in 10 anni.</dd>
+          <dt>Sportello</dt><dd>Domande accettate in ordine di arrivo finché ci sono fondi.</dd>
+          <dt>Graduatoria / scorrimento</dt><dd>Classifica delle domande; quando arrivano nuovi fondi si finanziano quelle successive.</dd>
+          <dt>APE</dt><dd>Attestato di prestazione energetica, lo fa un tecnico abilitato.</dd>
+          <dt>Comune montano</dt><dd>Comune classificato come montano dalla Regione: per la prima casa gli importi sono più alti.</dd>
+          <dt>Istanze OnLine (IOL)</dt><dd>Il portale della Regione FVG per presentare le domande con SPID o CIE.</dd>
+        </dl>
+
+        <h2>Link ufficiali</h2>
+        <ul class="link-utili">
+          <li><a href="https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/" target="_blank" rel="noopener">Regione FVG, sezione Casa</a></li>
+          <li><a href="https://www.regione.fvg.it/rafvg/cms/RAFVG/MODULI/bandi_avvisi/" target="_blank" rel="noopener">Regione FVG, Bandi e avvisi</a></li>
+          <li><a href="https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni" target="_blank" rel="noopener">Agenzia delle Entrate, agevolazioni casa</a></li>
+          <li><a href="https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html" target="_blank" rel="noopener">ENEA, detrazioni energetiche</a></li>
+          <li><a href="https://www.gse.it/servizi-per-te/efficienza-energetica/conto-termico" target="_blank" rel="noopener">GSE, Conto Termico</a></li>
+          <li><a href="https://www.consap.it/fondo-prima-casa/" target="_blank" rel="noopener">Consap, Fondo garanzia prima casa</a></li>
+          <li><a href="https://servizi2.inps.it/servizi/Iseepre/" target="_blank" rel="noopener">INPS, ISEE precompilato</a></li>
+        </ul>
+
+        <h2>Installa l'app</h2>
+        <div class="installa">
+          <p><strong>Android (Chrome):</strong> menu ⋮ → <em>Installa app</em> o <em>Aggiungi a schermata Home</em>.</p>
+          <p><strong>iPhone (Safari):</strong> tasto Condividi → <em>Aggiungi alla schermata Home</em>.</p>
+          <p><strong>Computer (Chrome / Edge):</strong> icona di installazione nella barra degli indirizzi.</p>
+          <button id="btn-installa" class="btn-primario" hidden>Installa ora</button>
+        </div>
+
+        <p class="nota">Questa app raccoglie informazioni pubbliche a scopo orientativo. Non è un servizio ufficiale della Regione: prima di fare domanda verifica sempre requisiti e scadenze sulla pagina ufficiale o con un CAF.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Dettaglio -->
+  <dialog id="dettaglio" class="dettaglio">
+    <div class="dettaglio-corpo" id="dettaglio-corpo"></div>
+  </dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

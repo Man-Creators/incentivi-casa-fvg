@@ -1,0 +1,36 @@
+name: Controllo nuovi bandi
+
+on:
+  schedule:
+    - cron: "17 5,11,17 * * *"   # tre volte al giorno (ora UTC)
+  workflow_dispatch: {}          # pulsante "Run workflow" per un controllo manuale
+  push:
+    branches: [main]
+    paths: ["data/incentivi.json", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aggiorna
+  cancel-in-progress: false
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Cerca nuovi bandi e notizie
+        run: node scripts/aggiorna.mjs
+      - name: Salva i risultati
+        run: |
+          git config user.name "aggiornamento-automatico"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/novita.json
+          git commit -m "Aggiornamento automatico bandi $(date -u +'%Y-%m-%d %H:%M') UTC" || echo "Nessuna modifica"
+          git pull --rebase
+          git push
