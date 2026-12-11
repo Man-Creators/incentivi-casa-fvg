@@ -184,3 +184,5 @@ legend { font-weight: 700; margin-bottom: 8px; }
 .btn, .btn-primario { white-space: nowrap; }
 #risultati-trova { scroll-margin-top: 130px; }
 .pill.urgente { color: #fff; background: var(--rosso); border-color: var(--rosso); }
+[hidden] { display: none !important; }
+@media (prefers-color-scheme: dark) { .toast { background: #e7edf5; color: #1b2430; } }
