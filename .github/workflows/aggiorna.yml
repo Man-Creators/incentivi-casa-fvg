@@ -25,7 +25,8 @@ jobs:
         with:
           node-version: 20
       - name: Richiamo al servizio di ricerca Cloudflare (lo tiene sempre attivo)
-        run: curl -fsS --max-time 60 -o /dev/null -w "Servizio Cloudflare: HTTP %{http_code}\n" "https://incentivi-casa-fvg.mandesign.workers.dev/?ping=1" || echo "Servizio Cloudflare non raggiungibile"
+        run: |
+          curl -fsS --max-time 60 -o /dev/null -w "Servizio Cloudflare HTTP %{http_code}\n" "https://incentivi-casa-fvg.mandesign.workers.dev/?ping=1" || echo "Servizio Cloudflare non raggiungibile"
       - name: Cerca nuovi bandi e notizie
         run: node scripts/aggiorna.mjs
       - name: Salva i risultati
