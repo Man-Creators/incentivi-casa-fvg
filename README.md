@@ -5,7 +5,8 @@ Web app (installabile su telefono e computer) che raccoglie bandi, contributi e 
 ## Come funziona
 - **Sito statico su GitHub Pages**: sempre online, nessun server da tenere acceso.
 - **Controllo automatico** (`.github/workflows/aggiorna.yml`): ogni 3 giorni legge le pagine della Regione FVG e Google News, salva i risultati in `data/novita.json` e il sito si aggiorna da solo.
-- **Pulsante Aggiorna**: scarica subito gli ultimi dati.
+- **Pulsante Aggiorna**: fa una ricerca online in tempo reale tramite un Cloudflare Worker (`servizio-ricerca/worker.js`, pubblicato su https://incentivi-casa-fvg.mandesign.workers.dev/) e segnala le novità.
+- **Bandi scaduti**: restano 7 giorni con l'etichetta Scaduto (campo `scade_il` in `data/incentivi.json`), poi spariscono.
 - **Installabile (PWA)**: su Android "Installa app", su iPhone "Aggiungi a schermata Home". Funziona anche offline.
 
 ## Aggiornare le schede

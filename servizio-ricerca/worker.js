@@ -34,20 +34,34 @@ async function scarica(url, ms) {
   return r.text();
 }
 
-async function daNotizie(q) {
-  const url = `https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:60d")}&hl=it&gl=IT&ceid=IT:it`;
-  const xml = await scarica(url, 10000);
+function leggiRss(xml, q, fonteDefault) {
   const out = [];
   for (const it of xml.split("<item>").slice(1, 26)) {
     const get = (tag) => { const m = it.match(new RegExp(`<${tag}[^>]*>([\\s\\S]*?)</${tag}>`)); return m ? pulisci(m[1]) : ""; };
-    let titolo = get("title"); const fonte = get("source"); const link = get("link"); const data = get("pubDate");
+    let titolo = get("title"); const fonte = get("source") || get("News:Source"); const link = get("link"); const data = get("pubDate");
     if (fonte && titolo.endsWith(" - " + fonte)) titolo = titolo.slice(0, -(fonte.length + 3));
     if (!titolo || !link) continue;
     if (!(haParola(titolo, PAROLE_CASA) && (haParola(titolo, PAROLE_INCENTIVO) || q.startsWith("site:")))) continue;
-    const daRegione = /regione\.fvg\.it|Regione Friuli|Regione Autonoma Friuli/i.test(fonte);
-    out.push({ titolo, link, fonte: fonte || "Google News", data: data ? new Date(data).toISOString() : null, tipo: daRegione ? "regione" : "notizia" });
+    const daRegione = /regione\.fvg\.it|Regione Friuli|Regione Autonoma Friuli/i.test(fonte + " " + link);
+    out.push({ titolo, link, fonte: fonte || fonteDefault, data: data ? new Date(data).toISOString() : null, tipo: daRegione ? "regione" : "notizia" });
   }
   return out;
+}
+
+// Prima Google News; se non risponde, Bing News
+async function daNotizie(q) {
+  try {
+    const xml = await scarica(`https://news.google.com/rss/search?q=${encodeURIComponent(q + " when:60d")}&hl=it&gl=IT&ceid=IT:it`, 8000);
+    if (!xml.includes("<item>") && !xml.includes("<rss")) throw new Error("risposta non valida");
+    return leggiRss(xml, q, "Google News");
+  } catch (e1) {
+    try {
+      const xml = await scarica(`https://www.bing.com/news/search?q=${encodeURIComponent(q)}&format=rss&setlang=it-IT&cc=IT`, 8000);
+      return leggiRss(xml, q, "Bing News");
+    } catch (e2) {
+      throw new Error(`Google: ${e1.message}; Bing: ${e2.message}`);
+    }
+  }
 }
 
 async function daRegione(p) {
@@ -61,7 +75,7 @@ async function daRegione(p) {
     if (p.filtro && !p.filtro.test(href)) continue;
     if (p.soloCasa && !haParola(testo, PAROLE_CASA)) continue;
     if (!p.filtro && !haParola(testo, PAROLE_INCENTIVO)) continue;
-    out.push({ titolo: testo, link: href, fonte: p.nome, data: null, tipo: "regione" });
+    out.push({ titolo: testo.length > 160 ? testo.slice(0, 157) + "…" : testo, link: href, fonte: p.nome, data: null, tipo: "regione" });
   }
   return out;
 }
@@ -80,7 +94,7 @@ async function cerca() {
   const risultati = await Promise.allSettled(lavori.map((l) => l.fn()));
   const fonti = []; const tutti = [];
   risultati.forEach((r, i) => {
-    fonti.push({ nome: lavori[i].nome, ok: r.status === "fulfilled" });
+    fonti.push({ nome: lavori[i].nome, ok: r.status === "fulfilled", ...(r.status === "rejected" ? { errore: String(r.reason?.message || r.reason).slice(0, 160) } : {}) });
     if (r.status === "fulfilled") tutti.push(...r.value);
   });
   const visti = new Set(); const elementi = [];
@@ -97,13 +111,13 @@ export default {
   async fetch(request, env, ctx) {
     const origin = request.headers.get("origin");
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(origin) });
-    // la stessa ricerca viene riusata per 10 minuti, per non pesare sulle fonti
+    // la stessa ricerca viene riusata per 5 minuti, per non pesare sulle fonti
     const cache = caches.default;
-    const chiave = new Request("https://cache.local/cerca");
+    const chiave = new Request("https://cache.local/cerca-v3");
     let risposta = await cache.match(chiave);
     if (!risposta) {
       risposta = new Response(JSON.stringify(await cerca()), {
-        headers: { "content-type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=600" },
+        headers: { "content-type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300" },
       });
       ctx.waitUntil(cache.put(chiave, risposta.clone()));
     }

@@ -1,5 +1,5 @@
 // Service worker: l'app funziona anche offline, i dati vengono sempre presi freschi quando c'è rete.
-const CACHE = "incentivi-casa-v5";
+const CACHE = "incentivi-casa-v6";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {

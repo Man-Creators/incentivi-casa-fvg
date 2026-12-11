@@ -11,7 +11,7 @@ const GIORNI_SCADUTO_VISIBILE = 7;
 const giorniDaScadenza = (i) => i.scade_il ? Math.floor((Date.now() - new Date(i.scade_il + "T23:59:59")) / 864e5) : null;
 const visibile = (i) => { const g = giorniDaScadenza(i); return g === null || g < GIORNI_SCADUTO_VISIBILE; };
 // Servizio che fa la ricerca online in tempo reale quando si preme "Aggiorna"
-const API_RICERCA = "";
+const API_RICERCA = "https://incentivi-casa-fvg.mandesign.workers.dev/";
 
 const stato = {
   incentivi: [], verificato: null, nota: "",
@@ -40,6 +40,11 @@ function toast(msg) {
 }
 
 /* ---------- Dati ---------- */
+// alcune fonti mandano le lettere accentate codificate male (es. "piÃ¹")
+function sistemaTesto(t = "") {
+  if (!/Ã|Â/.test(t)) return t;
+  try { return decodeURIComponent(escape(t)); } catch { return t; }
+}
 async function caricaJson(path) {
   const r = await fetch(`${path}?t=${Date.now()}`, { cache: "no-store" });
   if (!r.ok) throw new Error(r.status);
@@ -72,15 +77,20 @@ async function ricercaOnline() {
   const r = await fetch(API_RICERCA, { cache: "no-store", signal: AbortSignal.timeout(35000) });
   if (!r.ok) throw new Error(r.status);
   const dati = await r.json();
+  const primaVolta = localStorage.getItem("live") === null;
   const live = leggiLive();
   const conosciuti = new Set([...(stato.base.elementi || []).map((e) => e.link), ...Object.keys(live)]);
   const titoli = new Set([...(stato.base.elementi || []), ...Object.values(live)].map((e) => e.titolo.toLowerCase().slice(0, 90)));
   const ora = new Date().toISOString();
+  // alla prima ricerca su questo dispositivo niente è "nuovo": serve da punto di partenza
+  const quando = primaVolta ? new Date(Date.now() - 60 * 864e5).toISOString() : ora;
   let nuovi = 0;
   for (const e of dati.elementi || []) {
+    e.titolo = sistemaTesto(e.titolo); e.fonte = sistemaTesto(e.fonte);
     if (conosciuti.has(e.link) || titoli.has(e.titolo.toLowerCase().slice(0, 90))) continue;
-    live[e.link] = { ...e, prima_vista: ora }; nuovi++;
+    live[e.link] = { ...e, prima_vista: quando }; nuovi++;
   }
+  if (primaVolta) nuovi = 0;
   // tiene al massimo 300 elementi
   const tenuti = Object.values(live).sort((a, b) => b.prima_vista.localeCompare(a.prima_vista)).slice(0, 300);
   localStorage.setItem("live", JSON.stringify(Object.fromEntries(tenuti.map((e) => [e.link, e]))));
