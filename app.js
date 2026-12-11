@@ -55,6 +55,7 @@ const eNuovo = (e) => {
   const pc = stato.novita.primo_controllo;
   if (!e.prima_vista) return false;
   const pv = new Date(e.prima_vista).getTime();
+  if (e.trovato_dal_vivo) return Date.now() - pv < GIORNI_NUOVO * 864e5;
   // le voci trovate al primissimo controllo non sono "nuove"
   if (pc && pv - new Date(pc).getTime() < 3600e3) return false;
   return Date.now() - pv < GIORNI_NUOVO * 864e5;
@@ -88,7 +89,7 @@ async function ricercaOnline() {
   for (const e of dati.elementi || []) {
     e.titolo = sistemaTesto(e.titolo); e.fonte = sistemaTesto(e.fonte);
     if (conosciuti.has(e.link) || titoli.has(e.titolo.toLowerCase().slice(0, 90))) continue;
-    live[e.link] = { ...e, prima_vista: quando }; nuovi++;
+    live[e.link] = { ...e, prima_vista: quando, ...(primaVolta ? {} : { trovato_dal_vivo: true }) }; nuovi++;
   }
   if (primaVolta) nuovi = 0;
   // tiene al massimo 300 elementi
