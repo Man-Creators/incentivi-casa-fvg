@@ -4,7 +4,7 @@ Web app (installabile su telefono e computer) che raccoglie bandi, contributi e 
 
 ## Come funziona
 - **Sito statico su GitHub Pages**: sempre online, nessun server da tenere acceso.
-- **Controllo automatico** (`.github/workflows/aggiorna.yml`): tre volte al giorno legge le pagine della Regione FVG e Google News, salva i risultati in `data/novita.json` e il sito si aggiorna da solo.
+- **Controllo automatico** (`.github/workflows/aggiorna.yml`): ogni 3 giorni legge le pagine della Regione FVG e Google News, salva i risultati in `data/novita.json` e il sito si aggiorna da solo.
 - **Pulsante Aggiorna**: scarica subito gli ultimi dati.
 - **Installabile (PWA)**: su Android "Installa app", su iPhone "Aggiungi a schermata Home". Funziona anche offline.
 
