@@ -1,22 +1,22 @@
 {
-  "aggiornato": "2026-12-11T16:43:49.043Z",
+  "aggiornato": "2026-12-11T16:47:14.287Z",
   "primo_controllo": "2026-12-11T16:43:49.043Z",
-  "primo_giro": true,
+  "primo_giro": false,
   "fonti": [
     {
       "nome": "Regione FVG, sezione Casa",
       "ok": false,
-      "errore": "fetch failed"
+      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25001 milliseconds"
     },
     {
       "nome": "Regione FVG, Politiche per la famiglia",
       "ok": false,
-      "errore": "fetch failed"
+      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25002 milliseconds"
     },
     {
       "nome": "Regione FVG, Bandi e avvisi",
       "ok": false,
-      "errore": "fetch failed"
+      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25001 milliseconds"
     },
     {
       "nome": "Notizie: \"Friuli Venezia Giulia\" contributi casa",
@@ -48,6 +48,14 @@
     }
   ],
   "elementi": [
+    {
+      "titolo": "Casa: Amirante, nuovo bando per lavori efficientamento energetico",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlsY09MTTRnTkVGeDlDZWx2QXpMc1ZIakM0Q1QwWTRNWHp6Zm5CVzgtM2xMN3J1QkpITm1vb0pvSlpfRHJWLXFHRUktbmQ0c3hncG5PMV9UeXI3OURwRl9jQjM1UGhzQ1R5YWE0cWxvN0lQNUpGV2VWYlo5V04yWkNNTmp4YnIwSFJRckNSeERrU2M5SlFXLTZmWjBKNVpNbWtNUFVId1hEM2gzUE5lQll4QkJQRlpsd3pZYmNRdFYxSTZjQTY5bnBxQ1F1UdIBuAFBVV95cUxQQzJvY1RoelVVbU9oNThNa2cxaG1oZzQ2NFVkYnhKdkp5Z05oNThnQks5NEZNWHR6aXg0eE04XzBOUTBLNVFKLTcxbWU0YjZ4SXBvZVBCcXJnVkZrYTNLV05Fd3RXY1VjRHF6SE1rY2hKZGZhVEdJQXUxS0pxeEZmUVVZMnNtMjc4MFVrd0Y2ZWpWWkxpLU16V1o4V2puOS1qM1B3TmtpT0dobzhycm5xUlVxeXZEYVV4?oc=5",
+      "fonte": "Il Gazzettino",
+      "data": "2026-12-11T14:00:52.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-11T16:47:14.287Z"
+    },
     {
       "titolo": "Maternità fuori dal lavoro: cambia la domanda INPS",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ERTJNV1JUZDZiRGx6WUI4aG5BRGRVb1ZPa0pOaVRscEFXRjAzWXpzSnoxbEJxTUQ4Rk5sMk5HQXpHWXJZQmRwNDFLSzk3bllHWkdYcnBIaEpRVG9tSmo0elQ2S0o0SWV2aGlyM2F2cjM4UnJGV3FOOS1GLUc?oc=5",
@@ -492,17 +500,17 @@
   "pagine": {
     "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni": {
       "hash": "6f46508853d5447b",
-      "controllata": "2026-12-11T16:43:49.043Z",
+      "controllata": "2026-12-11T16:47:14.287Z",
       "cambiata_il": null
     },
     "https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html": {
       "hash": "10aa162dc39c2205",
-      "controllata": "2026-12-11T16:43:49.043Z",
+      "controllata": "2026-12-11T16:47:14.287Z",
       "cambiata_il": null
     },
     "https://www.consap.it/fondo-prima-casa/": {
       "hash": "490f9e5aa34b0e04",
-      "controllata": "2026-12-11T16:43:49.043Z",
+      "controllata": "2026-12-11T16:47:14.287Z",
       "cambiata_il": null
     }
   }
