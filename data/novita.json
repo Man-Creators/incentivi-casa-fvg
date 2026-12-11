@@ -1,22 +1,30 @@
 {
-  "aggiornato": "2026-12-11T16:47:14.287Z",
+  "aggiornato": "2026-12-11T16:52:58.029Z",
   "primo_controllo": "2026-12-11T16:43:49.043Z",
   "primo_giro": false,
   "fonti": [
     {
       "nome": "Regione FVG, sezione Casa",
       "ok": false,
-      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25001 milliseconds"
+      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 12002 milliseconds"
     },
     {
       "nome": "Regione FVG, Politiche per la famiglia",
       "ok": false,
-      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25002 milliseconds"
+      "errore": "host non raggiungibile in questo giro"
     },
     {
       "nome": "Regione FVG, Bandi e avvisi",
       "ok": false,
-      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 25001 milliseconds"
+      "errore": "host non raggiungibile in questo giro"
+    },
+    {
+      "nome": "Notizie: site:regione.fvg.it casa contributi",
+      "ok": true
+    },
+    {
+      "nome": "Notizie: site:regione.fvg.it bando abitazione",
+      "ok": true
     },
     {
       "nome": "Notizie: \"Friuli Venezia Giulia\" contributi casa",
@@ -49,20 +57,20 @@
   ],
   "elementi": [
     {
-      "titolo": "Casa: Amirante, nuovo bando per lavori efficientamento energetico",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlsY09MTTRnTkVGeDlDZWx2QXpMc1ZIakM0Q1QwWTRNWHp6Zm5CVzgtM2xMN3J1QkpITm1vb0pvSlpfRHJWLXFHRUktbmQ0c3hncG5PMV9UeXI3OURwRl9jQjM1UGhzQ1R5YWE0cWxvN0lQNUpGV2VWYlo5V04yWkNNTmp4YnIwSFJRckNSeERrU2M5SlFXLTZmWjBKNVpNbWtNUFVId1hEM2gzUE5lQll4QkJQRlpsd3pZYmNRdFYxSTZjQTY5bnBxQ1F1UdIBuAFBVV95cUxQQzJvY1RoelVVbU9oNThNa2cxaG1oZzQ2NFVkYnhKdkp5Z05oNThnQks5NEZNWHR6aXg0eE04XzBOUTBLNVFKLTcxbWU0YjZ4SXBvZVBCcXJnVkZrYTNLV05Fd3RXY1VjRHF6SE1rY2hKZGZhVEdJQXUxS0pxeEZmUVVZMnNtMjc4MFVrd0Y2ZWpWWkxpLU16V1o4V2puOS1qM1B3TmtpT0dobzhycm5xUlVxeXZEYVV4?oc=5",
-      "fonte": "Il Gazzettino",
-      "data": "2026-12-11T14:00:52.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:47:14.287Z"
-    },
-    {
       "titolo": "Maternità fuori dal lavoro: cambia la domanda INPS",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ERTJNV1JUZDZiRGx6WUI4aG5BRGRVb1ZPa0pOaVRscEFXRjAzWXpzSnoxbEJxTUQ4Rk5sMk5HQXpHWXJZQmRwNDFLSzk3bllHWkdYcnBIaEpRVG9tSmo0elQ2S0o0SWV2aGlyM2F2cjM4UnJGV3FOOS1GLUc?oc=5",
       "fonte": "Diario FVG",
       "data": "2026-12-10T19:40:50.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "BILANCIO. POZZO (PD): URGENTE PROROGA BANDO EFFICIENTAMENTO ENERGETICO",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb2MzWnZYbXZBbzlYREgxY2pBclZycFFCQWt2V3pzNTVPMS1wUG9ZUHlMY0F3bGVieFl0OHVPS0pGYWM1aGhxd2RCRDRxUEx6WHhoaDBsRjhyNmVaSndPQU9GLUFaR3lHZkZtZjQxRWloUXpubXhLX2RydjdabS1XTG5kYXdmWFM5dDFqTXJZdkZ3TW5CNmdicVB5aGQ1YVdI?oc=5",
+      "fonte": "Consiglio regionale del Friuli Venezia Giulia",
+      "data": "2026-12-10T18:02:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
     },
     {
       "titolo": "Casa, bando da 6 milioni in Friuli-Venezia Giulia: contributi alle imprese fino a 1,5 milioni",
@@ -145,6 +153,14 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
+      "titolo": "Edilizia, nuovi incentivi per case a prezzi accessibili",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDBsYXpWXzdqT0xKY0kyaXMxRXVWUGNoN09BMXBuSjREUmRreFlTOFgyY1d3V2ZtM3RMNkVUQWlNc0o5elFKei1QRXM1bno5RlBtdjZCUzk1V084eE0zZzUtTU01UWlVUHNtX1A1Vkp4ZlJtYjFTT2RuWERTQXNKZHlBaXc1RVBxMzB1NHlpRQ?oc=5",
+      "fonte": "La Vita Cattolica",
+      "data": "2026-11-27T12:31:26.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
+    },
+    {
       "titolo": "Bonus casa 2027: resta il 50% sulla prima casa, ma scatta la stretta su Ecobonus e mobili",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFTFNWSEpMX3FXc0xqeXFCclNmeUZ4N3JuVTQ4OGp4ckZQamtBbjJRZ0owQ3o3ZzQybHhjRG9KdjVNLWJ1MFc2b0dNSnZEWXRDU1E?oc=5",
       "fonte": "Fiscomania",
@@ -167,6 +183,14 @@
       "data": "2026-11-26T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "L.R. 8/2025 art. 3. Bando per la concessione di contributi alle persone fisiche per interventi di efficientamento energetico rea",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTnJ3aHQ5TGYxODFsTG15QWZyTk9QNmMyLURZZUV5RW9tQ2Z4ZkF1VGtxQndnX3BvYzZUcEo0ZzNZZHpOY1Q5ZGRyMDhMYU1KeVI1STFfelNZZ0xjcFpZdjhha1htNXE0QXVmamZJeEQwZ091MW1ySW9GM3RuUWZwUWRDOUN6SEYxS1V3RXd1dHgtS0FOdzZkTkFJZUppdDhNcGxaVmFVZktVeG43UlQ3UFFXa2RZX25YUEo1ZWFRYXBpV3loQ0dHeHNCbUx3U2t3QTJYLU56ek9jejdyLW1VT0docjBmNm1yMUZyTGN1MGVJRUpDX2JYYWNlVjlpNWUzSGZ0UkRHWFk4ZHBVbHc?oc=5",
+      "fonte": "Regione Autonoma Friuli Venezia Giulia",
+      "data": "2026-11-25T08:00:00.000Z",
+      "tipo": "regione",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
     },
     {
       "titolo": "Bonus casa 2027, cosa cambia: detrazioni al 50% e 36%, nuovi limiti e agevolazioni per mobili ed elettrodomestici",
@@ -199,6 +223,14 @@
       "data": "2026-11-21T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "BILANCIO. IV COMM: OK A 575 MLN PER CASA E TRASPORTI, 198 PER AMBIENTE",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeC1CUGxKeWtwQXo4aUxOcmRia0VXcHRVcDhLaTBWUGRLeW5HTGNmZjhnMWRFRUxrWnRBc1dUM29Fd200OHdaWjgtcHlVdEVQZEFRYjJybTRIemUwVVBJaklUdVhiMVZHNjMwNW9IR3lYUlBja0JrWkxyVWVQZVZhdjZjWjBWcnYzM0JiTmJSREIyV3pSMWJnMnNRSEc5QWNZ?oc=5",
+      "fonte": "Consiglio regionale del Friuli Venezia Giulia",
+      "data": "2026-11-20T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
     },
     {
       "titolo": "Mutui prima casa, la Manovra 2027 proroga la garanzia Consap all’80% fino al 2029",
@@ -441,12 +473,28 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
+      "titolo": "FAQ per CONTRIBUTI EFFICIENTAMENTO CONDOMINI 1. SOGGETTI CHE POSSONO PRESENTARE DOMANDA 1.1. D. Sono proprietario di una unità",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTDZPbnVlNHotNXQzUTA3YTBJM240Q1ZqTzV6LUJaSXVPRnY3MFlqMDJwenF1U0FfM0hxY2dEcTNQY2VJTVgwOERKUE9kY1NiZm1OYUNjWXRZSEdQOEctNHlOQlBiVEJoa2pRZ1pSbzRLRlNyMVd4X1BqMzVoWTk0djhldExHWnJIM2hVNGQwbURIZHlLN0xMcjE4bzliMkVSblpSNXNIOVhLZHFBblFVZzFlYjRXUnEtTVhXa3U1T194NndvSGloYjBB?oc=5",
+      "fonte": "Regione Friuli Venezia Giulia",
+      "data": "2026-10-22T07:00:00.000Z",
+      "tipo": "regione",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
+    },
+    {
       "titolo": "Manovra 2027, bonus casa e cedolare secca al 5%: il governo cerca le coperture",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0pxN0Z1M2NEQk9haXJvcVhETXZmMTN0NmNqbmlCRURXdV8tMnE3Z3dyajVwdXNzQkNONTFocllrVUliRVZtdk96VUtfNmdFYWlZMDJtSEtPemdxbklSUXYzSTdlQmZWa2pRMmV1T2ROVHkyYlJSZzRlbEZ2dnhjRGVhOUxqQUEwNnRuMVVFaw?oc=5",
       "fonte": "Sky TG24",
       "data": "2026-10-22T07:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "IMPRESE. IV COMM: PARERE POSITIVO A BANDO 6 MLN PER RECUPERO EDILIZIO",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWVsbmFIV3F0X0VnOGQ1VlFaUmNwY2MwZXNMTGlPNU82UTZiQTZwS1hHOWM5WG9oZThtODFCUDlqSXdQQXFzYm5GOC1CNGxMLUh6NUhVeVZUd0xOSUxlcHNJRnFqYkptNzlOa1phTnlEZllDckNGZ2tuY1dFTTZrYmkwVTR2Zl95S1dTVVRqcnc5YnhXb0FsSmNRamlrM3l5?oc=5",
+      "fonte": "Regione Autonoma Friuli Venezia Giulia",
+      "data": "2026-10-21T07:00:00.000Z",
+      "tipo": "regione",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
     },
     {
       "titolo": "Edilizia, via libera al bando da 6 milioni per recuperare immobili",
@@ -495,22 +543,30 @@
       "data": "2026-10-13T07:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "Contributi ai Comuni per interventi di ristrutturazione di immobili da utilizzare per finalità culturali",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaXNydEZFTmk1WWRfeDJBRUJDczJJUEpxbk44d3BDaDNfZVllYmZKNUpSbXF1TmZiaFlvSHBmQkdlWGdocHI1UU5GM0diQzIyNFptRnAtYy1PeVItQktFbHpiLXR2QjREckdNQ1ZzcG4ydXBLNVBtbEVpSDE3bTRkOXNnN0VWYVpsNUlsUHVNb2Q?oc=5",
+      "fonte": "Regione Autonoma Friuli Venezia Giulia",
+      "data": "2026-07-01T11:54:35.000Z",
+      "tipo": "regione",
+      "prima_vista": "2026-12-11T16:52:58.029Z"
     }
   ],
   "pagine": {
     "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni": {
       "hash": "6f46508853d5447b",
-      "controllata": "2026-12-11T16:47:14.287Z",
+      "controllata": "2026-12-11T16:52:58.029Z",
       "cambiata_il": null
     },
     "https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html": {
       "hash": "10aa162dc39c2205",
-      "controllata": "2026-12-11T16:47:14.287Z",
+      "controllata": "2026-12-11T16:52:58.029Z",
       "cambiata_il": null
     },
     "https://www.consap.it/fondo-prima-casa/": {
       "hash": "490f9e5aa34b0e04",
-      "controllata": "2026-12-11T16:47:14.287Z",
+      "controllata": "2026-12-11T16:52:58.029Z",
       "cambiata_il": null
     }
   }
