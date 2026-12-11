@@ -4,6 +4,9 @@
 
 import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
+const run = promisify(execFile);
 
 const OUT = "data/novita.json";
 const INCENTIVI = "data/incentivi.json";
@@ -42,7 +45,21 @@ const pulisci = (s = "") =>
 const parlaDiCasa = (t) => { const s = t.toLowerCase(); return PAROLE_CASA.some((p) => s.includes(p)); };
 const parlaDiIncentivi = (t) => { const s = t.toLowerCase(); return PAROLE_INCENTIVO.some((p) => s.includes(p)); };
 
+// Prima prova con fetch; se fallisce (es. certificati del sito incompleti) riprova con curl.
 async function scarica(url, ms = 25000) {
+  try { return await scaricaFetch(url, ms); }
+  catch (e1) {
+    try {
+      const { stdout } = await run("curl", ["-sSL", "--fail", "--compressed", "--max-time", String(ms / 1000), "-A", UA, "-H", "Accept-Language: it-IT,it;q=0.9", url], { maxBuffer: 20e6 });
+      return stdout;
+    } catch (e2) {
+      const causa = e1.cause ? ` (${e1.cause.code || e1.cause.message})` : "";
+      throw new Error(`${e1.message}${causa}; curl: ${String(e2.stderr || e2.message).trim().slice(0, 120)}`);
+    }
+  }
+}
+
+async function scaricaFetch(url, ms) {
   const ctrl = new AbortController();
   const t = setTimeout(() => ctrl.abort(), ms);
   try {

@@ -94,9 +94,11 @@ function cambiata(i) {
 function card(i, extra = "") {
   const pref = stato.preferiti.has(i.id);
   const camb = cambiata(i);
+  const gg = i.scade_il ? Math.ceil((new Date(i.scade_il + "T23:59:59") - Date.now()) / 864e5) : null;
+  const urg = gg != null && gg >= 0 && gg <= 30 ? `<span class="pill urgente">${gg === 0 ? "Scade oggi" : gg === 1 ? "Scade domani" : `Scade tra ${gg} giorni`}</span>` : "";
   return `<article class="card" data-id="${esc(i.id)}">
     <button class="stella ${pref ? "on" : ""}" data-stella="${esc(i.id)}" aria-label="${pref ? "Togli dai salvati" : "Salva"}" title="Salva">${pref ? "★" : "☆"}</button>
-    <div class="riga-pill">${pillStato(i.stato)}<span class="pill ambito">${esc(i.ambito)}</span>${camb ? `<span class="pill cambiata" title="La pagina ufficiale è cambiata il ${fmtData(camb)}">Pagina aggiornata</span>` : ""}</div>
+    <div class="riga-pill">${pillStato(i.stato)}<span class="pill ambito">${esc(i.ambito)}</span>${urg}${camb ? `<span class="pill cambiata" title="La pagina ufficiale è cambiata il ${fmtData(camb)}">Pagina aggiornata</span>` : ""}</div>
     <h3>${esc(i.titolo)}</h3>
     <p class="ente">${esc(i.ente)}</p>
     <p class="importo">${esc(i.importo)}</p>
@@ -118,7 +120,7 @@ function filtrati() {
     .filter((i) => !stato.soloAperti || i.stato === "aperto")
     .filter((i) => stato.ambito === "tutti" || i.ambito === stato.ambito)
     .filter((i) => !q || [i.titolo, i.ente, i.anteprima, i.importo, ...(i.dettagli || []), ...(i.requisiti || [])].join(" ").toLowerCase().includes(q))
-    .sort((a, b) => (ordine[a.stato] ?? 9) - (ordine[b.stato] ?? 9) || (a.ambito === "FVG" ? -1 : 1) - (b.ambito === "FVG" ? -1 : 1));
+    .sort((a, b) => (ordine[a.stato] ?? 9) - (ordine[b.stato] ?? 9) || (b.scade_il ? 1 : 0) - (a.scade_il ? 1 : 0) || (a.ambito === "FVG" ? -1 : 1) - (b.ambito === "FVG" ? -1 : 1));
 }
 
 function renderLista() {

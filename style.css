@@ -183,3 +183,4 @@ legend { font-weight: 700; margin-bottom: 8px; }
 @media (hover: hover) { .chip:hover { border-color: var(--blu); } .btn:hover { border-color: var(--blu); } }
 .btn, .btn-primario { white-space: nowrap; }
 #risultati-trova { scroll-margin-top: 130px; }
+.pill.urgente { color: #fff; background: var(--rosso); border-color: var(--rosso); }
