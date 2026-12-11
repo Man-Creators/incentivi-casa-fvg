@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}          # pulsante "Run workflow" per un controllo manuale
   push:
     branches: [main]
-    paths: ["data/incentivi.json", "scripts/**"]
+    paths: ["data/incentivi.json", "scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
+      - name: Richiamo al servizio di ricerca Cloudflare (lo tiene sempre attivo)
+        run: curl -fsS --max-time 60 -o /dev/null -w "Servizio Cloudflare: HTTP %{http_code}\n" "https://incentivi-casa-fvg.mandesign.workers.dev/?ping=1" || echo "Servizio Cloudflare non raggiungibile"
       - name: Cerca nuovi bandi e notizie
         run: node scripts/aggiorna.mjs
       - name: Salva i risultati
