@@ -6,10 +6,17 @@ const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const STATI = { "aperto": "Aperto", "chiuso": "Chiuso", "in-attesa": "In attesa di riapertura", "periodico": "Bando periodico" };
 const CAT = { acquisto: "Comprare", ristrutturazione: "Ristrutturare", energia: "Energia", mutuo: "Mutuo", affitto: "Affitto", famiglia: "Famiglia" };
 const GIORNI_NUOVO = 14;
+const GIORNI_SCADUTO_VISIBILE = 7;
+// giorni passati dalla scadenza (negativo = non ancora scaduto)
+const giorniDaScadenza = (i) => i.scade_il ? Math.floor((Date.now() - new Date(i.scade_il + "T23:59:59")) / 864e5) : null;
+const visibile = (i) => { const g = giorniDaScadenza(i); return g === null || g < GIORNI_SCADUTO_VISIBILE; };
+// Servizio che fa la ricerca online in tempo reale quando si preme "Aggiorna"
+const API_RICERCA = "";
 
 const stato = {
   incentivi: [], verificato: null, nota: "",
   novita: { elementi: [], fonti: [], pagine: {} },
+  base: { elementi: [], fonti: [], pagine: {} },
   cat: "tutti", testo: "", soloAperti: false, ambito: "tutti", tipoNov: "tutti",
   preferiti: new Set(JSON.parse(localStorage.getItem("preferiti") || "[]")),
 };
@@ -48,27 +55,65 @@ const eNuovo = (e) => {
   return Date.now() - pv < GIORNI_NUOVO * 864e5;
 };
 
+// Elementi trovati dalle ricerche dal vivo, ricordati su questo dispositivo
+const leggiLive = () => { try { return JSON.parse(localStorage.getItem("live") || "{}"); } catch { return {}; } };
+function unisciLive() {
+  const live = leggiLive();
+  const base = stato.base.elementi || [];
+  const presenti = new Set(base.map((e) => e.link));
+  const limite = Date.now() - 90 * 864e5;
+  const extra = Object.values(live).filter((e) => !presenti.has(e.link) && new Date(e.data || e.prima_vista) > limite);
+  stato.novita = { ...stato.base, elementi: [...base, ...extra].sort((a, b) => new Date(b.data || b.prima_vista) - new Date(a.data || a.prima_vista)) };
+  const ultima = localStorage.getItem("ultimaRicerca");
+  if (ultima && (!stato.novita.aggiornato || ultima > stato.novita.aggiornato)) stato.novita.aggiornato = ultima;
+}
+
+async function ricercaOnline() {
+  const r = await fetch(API_RICERCA, { cache: "no-store", signal: AbortSignal.timeout(35000) });
+  if (!r.ok) throw new Error(r.status);
+  const dati = await r.json();
+  const live = leggiLive();
+  const conosciuti = new Set([...(stato.base.elementi || []).map((e) => e.link), ...Object.keys(live)]);
+  const titoli = new Set([...(stato.base.elementi || []), ...Object.values(live)].map((e) => e.titolo.toLowerCase().slice(0, 90)));
+  const ora = new Date().toISOString();
+  let nuovi = 0;
+  for (const e of dati.elementi || []) {
+    if (conosciuti.has(e.link) || titoli.has(e.titolo.toLowerCase().slice(0, 90))) continue;
+    live[e.link] = { ...e, prima_vista: ora }; nuovi++;
+  }
+  // tiene al massimo 300 elementi
+  const tenuti = Object.values(live).sort((a, b) => b.prima_vista.localeCompare(a.prima_vista)).slice(0, 300);
+  localStorage.setItem("live", JSON.stringify(Object.fromEntries(tenuti.map((e) => [e.link, e]))));
+  localStorage.setItem("ultimaRicerca", dati.aggiornato || ora);
+  stato.base.fonti = dati.fonti || stato.base.fonti;
+  return nuovi;
+}
+
 async function carica(manuale = false) {
   const btn = $("#btn-aggiorna");
   btn.classList.add("gira"); btn.disabled = true;
-  const primaNuovi = new Set((stato.novita.elementi || []).map((e) => e.link));
-  const primaAgg = stato.novita.aggiornato;
+  if (manuale) toast("Sto cercando nuovi bandi online…");
   try {
     const [inc, nov] = await Promise.all([caricaJson("data/incentivi.json"), caricaJson("data/novita.json").catch(() => null)]);
-    stato.incentivi = inc.incentivi || [];
+    stato.incentivi = (inc.incentivi || []).filter(visibile).map((i) => {
+      const g = giorniDaScadenza(i);
+      return g !== null && g >= 0 ? { ...i, stato: "chiuso", scaduto: true } : i;
+    });
     stato.verificato = inc.verificato_il;
     stato.nota = inc.nota || "";
-    if (nov) stato.novita = nov;
+    if (nov) stato.base = nov;
     localStorage.setItem("ultimaApertura", new Date().toISOString());
-    renderTutto();
-    if (manuale) {
-      const arrivati = (stato.novita.elementi || []).filter((e) => !primaNuovi.has(e.link)).length;
-      if (primaAgg && arrivati > 0) toast(`${arrivati} novità trovate`);
-      else {
-        const n = (stato.novita.elementi || []).filter(eNuovo).length;
-        toast(n ? `Dati aggiornati: ${n} novità degli ultimi ${GIORNI_NUOVO} giorni` : "Dati aggiornati, nessun nuovo bando");
-      }
+    let nuovi = null;
+    if (manuale && API_RICERCA) {
+      try { nuovi = await ricercaOnline(); }
+      catch { toast("La ricerca online non ha risposto, mostro gli ultimi risultati salvati."); }
     }
+    unisciLive();
+    renderTutto();
+    if (manuale && nuovi !== null) {
+      toast(nuovi > 0 ? `Trovate ${nuovi} novità! Le vedi nella scheda Novità` : "Ricerca fatta: nessun nuovo bando rispetto all'ultima volta");
+      const b = $("#badge-novita"); if (nuovi > 0) { b.hidden = false; }
+    } else if (manuale && !API_RICERCA) toast("Dati aggiornati");
   } catch (e) {
     toast("Sei offline? Mostro gli ultimi dati salvati.");
   } finally {
@@ -95,7 +140,7 @@ function card(i, extra = "") {
   const pref = stato.preferiti.has(i.id);
   const camb = cambiata(i);
   const gg = i.scade_il ? Math.ceil((new Date(i.scade_il + "T23:59:59") - Date.now()) / 864e5) : null;
-  const urg = gg != null && gg >= 0 && gg <= 30 ? `<span class="pill urgente">${gg === 0 ? "Scade oggi" : gg === 1 ? "Scade domani" : `Scade tra ${gg} giorni`}</span>` : "";
+  const urg = i.scaduto ? `<span class="pill urgente">Scaduto, sparisce tra ${GIORNI_SCADUTO_VISIBILE - giorniDaScadenza(i)} giorni</span>` : gg != null && gg >= 0 && gg <= 30 ? `<span class="pill urgente">${gg === 0 ? "Scade oggi" : gg === 1 ? "Scade domani" : `Scade tra ${gg} giorni`}</span>` : "";
   return `<article class="card" data-id="${esc(i.id)}">
     <button class="stella ${pref ? "on" : ""}" data-stella="${esc(i.id)}" aria-label="${pref ? "Togli dai salvati" : "Salva"}" title="Salva">${pref ? "★" : "☆"}</button>
     <div class="riga-pill">${pillStato(i.stato)}<span class="pill ambito">${esc(i.ambito)}</span>${urg}${camb ? `<span class="pill cambiata" title="La pagina ufficiale è cambiata il ${fmtData(camb)}">Pagina aggiornata</span>` : ""}</div>

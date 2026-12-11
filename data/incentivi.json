@@ -1,6 +1,6 @@
 {
   "verificato_il": "2026-12-11",
-  "nota": "Schede compilate a mano dalle fonti ufficiali e dalla stampa specializzata. Importi e scadenze cambiano: controlla sempre la pagina ufficiale prima di fare domanda.",
+  "nota": "Schede compilate a mano dalle fonti ufficiali e dalla stampa specializzata. Importi e scadenze cambiano: controlla sempre la pagina ufficiale prima di fare domanda. I bandi scaduti restano visibili per 7 giorni con l'etichetta Scaduto, poi spariscono da soli.",
   "incentivi": [
     {
       "id": "fvg-prima-casa",
@@ -206,7 +206,8 @@
         ],
         "isee_max": 25000
       },
-      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/"
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/",
+      "scade_il": "2025-11-04"
     },
     {
       "id": "fvg-ristrutturazione-lr8",
@@ -267,7 +268,8 @@
           "energia"
         ]
       },
-      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA24/"
+      "link": "https://www.regione.fvg.it/rafvg/cms/RAFVG/famiglia-casa/casa/FOGLIA24/",
+      "scade_il": "2026-09-15"
     },
     {
       "id": "fvg-affitto",
