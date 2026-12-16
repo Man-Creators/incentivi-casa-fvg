@@ -1,12 +1,12 @@
 {
-  "aggiornato": "2026-12-13T19:53:25.505Z",
+  "aggiornato": "2026-12-16T15:56:27.969Z",
   "primo_controllo": "2026-12-11T16:43:49.043Z",
   "primo_giro": false,
   "fonti": [
     {
       "nome": "Regione FVG, sezione Casa",
       "ok": false,
-      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 12002 milliseconds"
+      "errore": "fetch failed (UND_ERR_CONNECT_TIMEOUT); curl: curl: (28) Connection timed out after 12001 milliseconds"
     },
     {
       "nome": "Regione FVG, Politiche per la famiglia",
@@ -57,28 +57,44 @@
   ],
   "elementi": [
     {
-      "titolo": "Casa: nuovo bando per lavori efficientamento energetico in Fvg",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU2lkTmdEc2x3UFVkVmNCaEU5andkUEFQUHVScjZiLUl5aEdrMWlxS2xpQVRKUERpbUpxS29DUkVCRW90RHhRaE5PNFJzOTVqM0RpY2lpc1NiUmhYb3Bncl9tN1RHTVJQdUI5MjEzZUg4SjE3WkdrQlNmZEpNcGd6cW1Qb3ZGV1RXVmkyRWVySkYyV055UEhnXw?oc=5",
-      "fonte": "Giornale Nord Est",
-      "data": "2026-12-11T16:49:42.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
-    },
-    {
-      "titolo": "Bonus casa 2027, la Manovra proroga il 50% sulla prima casa e il 36% sulle altre",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWpTZkR2WUsxcWVHcXMteFdTUk5FRlR4OG1WNnlTV1ZIS3FxMjFzRkNvT1dyOC10NmpETWR1U3JOQkw1WXFmcHBuRG5WejItdjg3bG9pZFl2TXEtcnVWN3BBRjhmOEVZclhNUmU3QTQzVW83c1kxMm9kc2UzdTRfeDNsQQ?oc=5",
-      "fonte": "PMI.it",
-      "data": "2026-12-11T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
-    },
-    {
-      "titolo": "Maternità fuori dal lavoro: cambia la domanda INPS",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ERTJNV1JUZDZiRGx6WUI4aG5BRGRVb1ZPa0pOaVRscEFXRjAzWXpzSnoxbEJxTUQ4Rk5sMk5HQXpHWXJZQmRwNDFLSzk3bllHWkdYcnBIaEpRVG9tSmo0elQ2S0o0SWV2aGlyM2F2cjM4UnJGV3FOOS1GLUc?oc=5",
-      "fonte": "Diario FVG",
-      "data": "2026-12-10T19:40:50.000Z",
+      "titolo": "Legge di Bilancio 2027 punto per punto: dai bonus edilizi al condono, dalla flat tax al piano casa",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UU1dzbGROOEFKVmhXVWVqVkJBRGplSXU4RGlNNDk4NWlnTmR0NEdiM08xbThfeFNuTG9IeVdNdUR4a1lfUUQ2VDdERmxzMW12WUZBUzMtUUR0dw?oc=5",
+      "fonte": "ACCA software",
+      "data": "2026-12-14T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "Bonus casa 2027: conviene concludere i lavori entro dicembre?",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdVc1ZHJOelVJeTRJcmVLdlRCZzNMOF95WkwxQktndV9oUnpzUVZ6ZlRGNV80UndQRlpNT1F1ekJtM0RCbkpoalVFSmhacVBCR1FzUWZWX0RDX3o0MTJDR21GOWxjb1lZeEFVcmhTQ1RCaFRMdGxHMUNjSl9QSDkxX19Ibi1vNDNDZ3lPMlFMdTA0R05yc2c?oc=5",
+      "fonte": "Orizzonte Scuola Notizie",
+      "data": "2026-12-12T08:15:32.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Efficientamento energetico della casa, nuovo bando in arrivo: chi può fare domanda",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc2wtWk1tQjU1WC1fXy1sNmtWSEJZbjJqZi1jcE1wQU9FR1hoVk1hNzgyNGhOclZEaUZhNUJEZVNwZ19sQnpHbWxJZ0k4YTZNVzNBUktsNkwwOHlNOWlYT2wwSk45MEo4bzhUanFrX18yMGs3bUlHOHlNQmpRU2VRa0JmTFRxWW5tZTh6VlZzSFFsNXVpY2tzUzJWX0dFUWdQajZEZTN0VHRUQ0E?oc=5",
+      "fonte": "Friuli Oggi",
+      "data": "2026-12-11T18:09:11.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Casa: Amirante, nuovo bando per lavori efficientamento energetico",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNHlsY09MTTRnTkVGeDlDZWx2QXpMc1ZIakM0Q1QwWTRNWHp6Zm5CVzgtM2xMN3J1QkpITm1vb0pvSlpfRHJWLXFHRUktbmQ0c3hncG5PMV9UeXI3OURwRl9jQjM1UGhzQ1R5YWE0cWxvN0lQNUpGV2VWYlo5V04yWkNNTmp4YnIwSFJRckNSeERrU2M5SlFXLTZmWjBKNVpNbWtNUFVId1hEM2gzUE5lQll4QkJQRlpsd3pZYmNRdFYxSTZjQTY5bnBxQ1F1UdIBuAFBVV95cUxQQzJvY1RoelVVbU9oNThNa2cxaG1oZzQ2NFVkYnhKdkp5Z05oNThnQks5NEZNWHR6aXg0eE04XzBOUTBLNVFKLTcxbWU0YjZ4SXBvZVBCcXJnVkZrYTNLV05Fd3RXY1VjRHF6SE1rY2hKZGZhVEdJQXUxS0pxeEZmUVVZMnNtMjc4MFVrd0Y2ZWpWWkxpLU16V1o4V2puOS1qM1B3TmtpT0dobzhycm5xUlVxeXZEYVV4?oc=5",
+      "fonte": "Il Gazzettino",
+      "data": "2026-12-11T14:00:52.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Case a prezzi accessibili in Friuli, contributi fino a 1,5 milioni per recuperare gli immobili",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZlo0X294bkxuTTdJSjZJY2ZiOUFIRUVtdGdWWmx5cFo0QW8yeVJObGM1YTY4Qkd0OEhjbjNWZnEwOUpzNlQ0RHU1LWJwNUdoNDY2M3J3ZElZY0tocER4cjY5aXRXWHhxZ3VEbnRkVlptWkQ1RUFQOUhzbDc5X0tUVllNSUZpUmYxQ0QtMTdpVEhkWlFWckVqWUFtSXpXaHRhM0ZPdlR2T29FVnNqendiQ1dyT1VjX3gzRWllMzFvRnFYUlhYN0I5T1B6Mnl1LWItVEJUZlN2Um4wZmlkMkE0NnRHaDhxZUhzY2VYX04tMjc?oc=5",
+      "fonte": "Friuli Oggi",
+      "data": "2026-12-10T13:46:33.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Casa, bando da 6 milioni in Friuli-Venezia Giulia: contributi alle imprese fino a 1,5 milioni",
@@ -89,28 +105,12 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
-      "titolo": "Ecobonus 2027, per i lavori in casa cambia lo sgravio: scatta il tetto unico di 96 mila euro per infissi, pompe di calore e cappotto termico",
-      "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPcXc2dzNNWWNDMzI1NjFxdE5rdnJhV2h5MzZSSFBzQmdDRjliN3JNWHB0cjBTYlhOODZhREhPSXQ3aEVGN21RUDQ2MEZjdVpETGRwZmpuR3JGcWx1aUdnRWdHMk9KTWFjTGw2WkpXcWJ4dW80OEx4dGhVMlBaLTFBQzZiRWpaNlk3WGd6cGdlOTlyTC1QYTMtVlJWQ0Q4M1JXMGJDZjJ6WUk4bE02TUtSY0s3b3paVkRQYkR5YWItdzNDOTZXNExMNVpueFlXbE1pbnM1RF9YUTNTZTZGdFY2blZ2SUdaSDd6bG40TnVLT0ZqX29renRCUURaSDZWRnhLdVFuTU9hMklxdld2T01pUzNTV3ZrRHdHUGVEdFFqM1ktWmdJek1Md20ydnJ5RjN4N3B2dVMxemJqU1Rh0gHCAkFVX3lxTE9YY21Sd1l2dm8zWmdXengxcGRnNnRfTUJXZjdPZjh5Z1IwQ09zNGVHYjNUZlIxejVWMlRaR2phZFN4VlI1cGQwOHBXVGlKRGxSNTZScG13ek9hZXRLNVdXU1VTSGhQa1k3dE0xMGRNemtwMEJ3a2IzT1lncHN2NTZLanU3SXFoakdGR3dQeFZ2TDdEbURmTW9kNy1rSzUxcmhFTXNtbzRCV0VfUUd5bFVYLVZPOTFocEJlMUR1Uko1Q1Z0TnpzLXl4cnZocWtKRFAtaU9WSDRjTDVRY1BZbmVNVVFSLVJtam83dXdoNWVxRUVoc0JtaDN0NnYyRkdZR1JLQmZySVVCOHQ2ejRab2JjS2ZnS3NodTJ1SzhpOUFIRDZ5M3JqOXlHQVhUU3pkNFVhRGRUVDRrSThCZUtsc2xYbHc?oc=5",
-      "fonte": "Corriere della Sera",
-      "data": "2026-12-10T08:25:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
-    },
-    {
-      "titolo": "Bando Fotovoltaico FVG 2026: domande chiuse il 30 settembre",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYzFlX3NYVXlZOWFtUlc0WlJCcU4xMjdzNHNMM1o2TDBjd19ma3RXMEtQUk15TWJNS2pESlpWWWo5OG10WUpib3RSazVBbjN0R0VWV1ZIQmNmZEhWclM4N2FkbjRSWndRWm5kM1JLcEkzT1RWM3NmcnRGUklEaTZWcFdHa0xtZ3BKaDdTdjI1aFhtb2xRVmRFY1doU2xOZDg?oc=5",
+      "titolo": "Fondo Perduto Acquisto Immobili 2027: Cosa Copre Davvero",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTmxQbmpjWEpld3Q0TmZKM29IY1ZFSUpWcWQ1SXkwSjlWcHFkZ0FiejhCV0xWcDdfVi1BWUJuWHprb3BMX3R2STRrVER0aW9EQ0tsUllhNUwzYU9pdHRGTGpfSXFEYy1sdEdoZXMyY2Y2bzQxVFYxeEFYWVEtWTczZzRBLURid3Z3Q05KUw?oc=5",
       "fonte": "Incentivimpresa",
-      "data": "2026-12-07T08:00:00.000Z",
+      "data": "2026-12-10T08:00:00.000Z",
       "tipo": "notizia",
-      "prima_vista": "2026-12-11T17:13:28.761Z"
-    },
-    {
-      "titolo": "Legge di Bilancio 2027 punto per punto: dai bonus edilizi al condono, dalla flat tax al piano casa",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UU1dzbGROOEFKVmhXVWVqVkJBRGplSXU4RGlNNDk4NWlnTmR0NEdiM08xbThfeFNuTG9IeVdNdUR4a1lfUUQ2VDdERmxzMW12WUZBUzMtUUR0dw?oc=5",
-      "fonte": "ACCA software",
-      "data": "2026-12-07T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Bonus per riqualificare casa, il bando chiude a fine dicembre: cosa cambia nel 2027",
@@ -135,6 +135,14 @@
       "data": "2026-12-02T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "«Fuga» dei Comuni verso il Friuli Venezia Giulia, i bonus della Regione autonoma che il Veneto sogna (ma non può permettersi): benefici per casa, bebè, caldaie e anche vacanze",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNQS1zYVhlUEI4MHo1TldBNlVLZ1RpQWNEWmkwTGRIS2hEcEt1c1dUQTFORWlxYWdUdE82WU04aVZpU0JQeFlRSDYweUVGdm1NQldzMTFzTlBodEtVQlFRUC0zazlTUzFXZ0RrdFJxLUhBSkZEd0FPRkJPQXVGOXRidnlnN3diR3pmZ2xDQTdKMmt2Qi1GZklldFpXMmNwSWRVQ2RzTW9nVTNTY1pyR2xJZ1JOdXNyb285alE5bVg4TXVPYlBpNTRYVzdxS3FFaGJMTC02TnN5NzctdmotNEtPbGQwc2lzbURQdThiVjRaSWI2QngwUTFpQkF1R3NOSjJZdTJSYWp4STdXbU8xeVRPNFkxRXVubDczVUU0NEF2WmJubE0xeG1OWWxuOUpfU19hTHJXV3gyQ3F1djE3MEtvUjdqWHowMzhUcWZQTVFYRmh5UdIB1wJBVV95cUxQYjROZHhjT1JUaEJQVFA5UzhqX1FhcHhWMzdZaHhQZ2lBczhNT3paVVp0OEkzeUI1U3dLd2VRS2lIVjQ4dzVtSm9BSmdZYldiVzdpUTM4WTMxS19FdV9xRTlzLWVaNHphYlhJZnBTYWtVRWpadVA4eExFUzlIMU9ZeVNRMmVtc3NibjhrYklSWTQtenAxLVBQZk91S1dyMGR6eVVfeDVlOFhDWW9MUnhPX1hXT3kyX1MzbXVLOFZFc09kTjd3RGRRbUlETVBpem9mYklXTjJnck5GNlllamI1NW9hV1pDTlJPNE5NWVE1NGtrV2ZkejNLOWFJbnBBWjdmdV9odVptZ2JPeTRxdS1uV1RZa19Yal9aQWNtd1pCQ1czTWhVbVVPbVk4bEp1WVpucW1XQ00wOWQ5cFBBR29obGRjRTkxUmd4VnlTa1NYbnQ5V1owN2Ew?oc=5",
+      "fonte": "Corriere del Veneto",
+      "data": "2026-11-29T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Edilizia, nuovi incentivi per case a prezzi accessibili",
@@ -193,26 +201,10 @@
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
-      "titolo": "Pordenone: Sicurezza in casa, 300mila euro di contributi ai cittadini. Per la prima volta anche i condomini",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaHNXZGtCaUdqMTF1QllCLUZ3SzZpNF9HdnFSZDAyVU1mTndqcWx2N2xJeG1YVGE2Yi01Wk52bDI2QUdEZS1tWTBwcTVqbURIRFFnNnNDNU93YmlZYVJSQjRXNTF2NFBmYnczdkFrb01vTmVIZGZTQ0NGbjJwUkY1elY0Y2hpLS1ySmRrZTdmWXdtbVBXMkl3S1I0NEs3b1RKRkVpN2piRWxWWkRkZUwyOFhpZnBqdzg4Rks0UzhDU3BfQnloaWlBNUNhcEFTNURLSHc?oc=5",
-      "fonte": "Giornale Nord Est",
-      "data": "2026-11-23T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
-    },
-    {
       "titolo": "Bonus casa 2027: la Manovra conferma il 50% sulla prima casa.",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMHVTdHBneUtRc3IzX3VoS3lSUmZWX0hER3dDTWREM3ZGSWhteDdyMFBYa25rZFppSm9FX2VzMzctLTRlM0ZETnRLLW1JTHFtSTBVaHR0WU5qMzR6UjZWZFQxbnJpbWpGVk9qQ2xWTnQ3RlptXzktOENOY09xaDBXT1JZMFV0Z0FNRElwcXFqQjhSY3lOWUhzZ0VxcUlxRFFSNEE?oc=5",
       "fonte": "MutuiSupermarket",
       "data": "2026-11-23T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
-    },
-    {
-      "titolo": "Nuovi incentivi e bonus edilizi in arrivo per le case del Friuli e delle altre regioni in Italia",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSTdydnBBUldIZVhnOExXMEpmWkJoV2xUUmJWc1JDWVYwWV9BWlRNcWRMNEVaY29fQlBPbUlTSExaRkxaVHdIei1MWmdHZ1loWEVfSmUtV1VyNzZhVmFiSEM2aFEyelhHVDRVWDJfYW04VTNvMGVBZ2FaZTQwaksxTnI1Q2dUVHF5TmJnMkZaN09SbU1oYWR1TzlBSXZxNXdFR2d5bU9Sd2Z5YjFrMi1sTVFSbEJkVkktVUt5SHhuaHAxeVJZNnNMZHhkeE0xYUJLRkZlNHU2eXp0cnM?oc=5",
-      "fonte": "Businessonline.it",
-      "data": "2026-11-21T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
@@ -223,14 +215,6 @@
       "data": "2026-11-20T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:52:58.029Z"
-    },
-    {
-      "titolo": "BILANCIO. PUTTO (PAT-CIV): CHIAREZZA SU CONTRIBUTI RISTRUTTURAZIONI",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTUtQTZuWWhRa2xvVkhhRlY2QnZNcTJrZ3JHWXJ5eHVpVkdOSzJMZWg2QWFVMzNqbjMzQ1hJeXo5c1h3b2MzSTBFOW04UFhKZV9YT1g2N2QtTjhxYk5vQUlBMTRHMEw3SWwxaUN5V1JNMmM2dnQ3cFpIRFBpWFZUVnpxVjBpS29wWWdWQmg5RUdfMERLbVRDQmZDZ21rbkFD?oc=5",
-      "fonte": "Consiglio regionale del Friuli Venezia Giulia",
-      "data": "2026-11-20T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
     },
     {
       "titolo": "Mutui prima casa, la Manovra 2027 proroga la garanzia Consap all’80% fino al 2029",
@@ -257,17 +241,17 @@
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
-      "titolo": "Mutui prima casa, il Fondo Consap ha garantito oltre 512mila finanziamenti",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWRDZmdOQnctNF82SWN6WGZoV0VuNXZPaHQyOHhLRklCMU91T2xBZjNoUjdmOFhhTUUyWjdxa2VBbk5Ldmg5b2hLenJqN2NhakQ5SDdzSHFDWGx1QVZZdGlhVC1DTGlndWNmVVVaVmhsbGlkZTE2SXAxSUx0c0poUmU0bFlSMkw3elhOcWxlenlTY0hlVl9YbXVJcFlRems2?oc=5",
-      "fonte": "Be Bankers",
+      "titolo": "Casa: Oltre il 20% dei mutui prima casa è garantito dal Fondo Consap",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNE02V3NpRjJiOUkyeWIxOFNSa3NRU0dpWGVoeUQyWjlGY2NIRGNaUFhvQU9uOGpWRVlQTmNBaXZoTU95WVBaTUtPYlB2dXpYWlVibk5SYi1MM2JqTnEtMXRfYXBXOTNnMXBqMFZoYm5CX1lMV1VwZkpobHloV3hLLVRIeVFmd2QwVUhwMXFxY1gxWlE?oc=5",
+      "fonte": "Consap",
       "data": "2026-11-17T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
-      "titolo": "Casa: Oltre il 20% dei mutui prima casa è garantito dal Fondo Consap",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNE02V3NpRjJiOUkyeWIxOFNSa3NRU0dpWGVoeUQyWjlGY2NIRGNaUFhvQU9uOGpWRVlQTmNBaXZoTU95WVBaTUtPYlB2dXpYWlVibk5SYi1MM2JqTnEtMXRfYXBXOTNnMXBqMFZoYm5CX1lMV1VwZkpobHloV3hLLVRIeVFmd2QwVUhwMXFxY1gxWlE?oc=5",
-      "fonte": "Consap",
+      "titolo": "Mutui prima casa, il Fondo Consap ha garantito oltre 512mila finanziamenti",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWRDZmdOQnctNF82SWN6WGZoV0VuNXZPaHQyOHhLRklCMU91T2xBZjNoUjdmOFhhTUUyWjdxa2VBbk5Ldmg5b2hLenJqN2NhakQ5SDdzSHFDWGx1QVZZdGlhVC1DTGlndWNmVVVaVmhsbGlkZTE2SXAxSUx0c0poUmU0bFlSMkw3elhOcWxlenlTY0hlVl9YbXVJcFlRems2?oc=5",
+      "fonte": "Be Bankers",
       "data": "2026-11-17T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T17:13:28.761Z"
@@ -281,12 +265,52 @@
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
+      "titolo": "L.R. 1/2023. Bando per la concessione di incentivi a persone fisiche per acquisto e installazione di impianto fotovoltaico e di",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcnpwWTdBZjBrdHhicmhtRWJ4MmR5TXBvbjJqOWl3WVBGNGg3WF9QNE9taUZCcWotTnhQYUtTcWQ2NnZqYXphWllPTDc0YUo1bmE1azM1TEVUWUdRU2MzMDUzbHc5QWxpME5vaENmazdUT0FmejJ5b05YSWU5UTBEUW04RjdlSVRFTmNMRUJLbmMwekNpSHJHOURUZURVMEpNNG0xVjBEbGNtMjFDQlkxSS1qV1VuTHlOR2JKWXgxdVNwX0pxdUNPV0tTa01TeDNNRHk4a3Z6WVhCOUdTNERuVVRQWUhiVnBJb1NITXFtUXhidTYyN2x3NUpTZnE?oc=5",
+      "fonte": "Regione FVG",
+      "data": "2026-11-13T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
       "titolo": "Manovra 2027, fondo mutui prima casa prorogato fino al 2029: la novità",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX25rUUF1bHA4blVBUlcyREdwa2FXdnd3WXc1dVRKYVlzZDEtREgwbzgxYU50X2pIcWZLRXZQd0F0S1B4Mi02bTJkQU9CeVZULUpBVF9JXzVtQjdpUDh4dmJtSG00SjFMQ25LajV3RmV6dE1SUkQ4UGg1dWNnNjVvYmFVQ3o4RHlwNHc?oc=5",
       "fonte": "Sky TG24",
       "data": "2026-11-13T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T17:13:28.761Z"
+    },
+    {
+      "titolo": "Mutuo prima casa Consap prorogato fino al 2029, chi può chiedere la garanzia",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWVpaTZlbGtYdE9yR1VJb0NqQmxIRGxpdjVoR2FiTmlCRGw3cWJVRDA3cjBZZFpQcmlfRUFiZmloMmZ3b1FsTnRRVEFicWN2RnFIUTJ2cjl1eFV5aGZYYTlJdVVqcXlJX0dzRFZQWG4td2ZoeF9GN0lJaVJud3BxNTB6eGFRLWtnQWtzUkt6cw?oc=5",
+      "fonte": "Money.it",
+      "data": "2026-11-13T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Casa:Amirante, oltre 13,2mln per efficientamento energetico abitazioni",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNLVRIZzhiWDhwb1JLbFUyN1UyMm5URk9MX25wbHFwX19MZG83RVNpcmRwUUpESnhhc3NrVWlvd2ZmcXhkb090eW5tWHdWMTBMT0FOc1llUGtheVNpSnRuUTViT0xMWXZoc3dDTW0xVk5UNEgtRTFBTzJvYmhrMlJqVElBNWZWODVta2tLdDlhemxYb0ZHaXFxWXBLeDFwclhBc2tfMGpxOFBEUzZzTjE2ckFkNUthdGM5MVFhZy05eTlEWHdXMDNfcTBIUnowSk5uTWo4UnNVNVRnWHUxcDJwWUpuTFNieVFsQ1h2RHpHZjFmd05jTktxVWUzY1FoeUNKc2lra2pXVlRLWHM5U2p5M2p3Q0tWdklHMzN6YkNYbUlrTDNGUmpN?oc=5",
+      "fonte": "Regione Autonoma Friuli Venezia Giulia",
+      "data": "2026-11-12T09:42:00.000Z",
+      "tipo": "regione",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Bonus edilizi 2027, Ance contro le 10 rate del superbonus e i nuovi limiti all’ecobonus",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUTB4OFYxVnl0YzVIQkRPS0NkSkJZbWlKNExRQXRzZDkyc2FpSjVLTjFIcTBUYlBNQVU3WFl5Vm5BcTZoRVg4YTdCcHJCNU1ocC1oTjM1NFpaYjQ3XzN5MklWVUF1dEJMM2tRbkpfQ1ByUHFGNnE3YkRSU05mSTBVUlRWWUJBdmt1RjM0SE9tWnBOeXdfdTJ5X0lJWTJ4bkUtcjdsNGU5cjNGTzJUaDR3RjFEWjlZckZldlZHcWNVZ9IBxAFBVV95cUxOOS0xM3ZFRGpaQVpwYTl3Q01jUFFzZ2JEYmtsUkdaSkFKRUZnOU1XbjNtdm8zdlV0S3VfT0FPa3lFbzBUYzB4OEMwRHFfNDNGUGE3djJwSmVObnhrNFlnb21TUUsxYmo1R2ZpSHdNcHY3MVQwbHJfMVFTZWhVVjYwWEdPWVFhQTFWREZudWVvTFQ0U0dlM0Q3NkZUX21DZWQ1Nlo1bmpLTXpBUHZwU0FqX0Q5ODFPMjhuaHljU2tNaDFwQlM3?oc=5",
+      "fonte": "Edilportale",
+      "data": "2026-11-12T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Bonus Casa 2027 e Bonus Mobili 2027: ancora al 50% con la Legge di Bilancio",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSVp3LWtUbnAtYjBZeWtmamZDaXk2WFN1cWdKRjlKUEZNdUYzekdBUjBValNSc1VPTDlpVnJJZHNlQjVjOC15Q0pOWjVqVDhpT3V2OF9aZmJWcmJQVlRiWXJTTTRscF9QSFBwakQteGNHR253ODk2c05tM2FaTzBXVzBwTDRHRVl3aGVxZ3BKcm9LeXlkOW82bDNtd1p0WVZvZ3c?oc=5",
+      "fonte": "Ingenio",
+      "data": "2026-11-11T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Bonus ristrutturazione, a quanto ammonterà la detrazione nel 2027 e chi ne avrà diritto",
@@ -311,6 +335,22 @@
       "data": "2026-11-07T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
+    },
+    {
+      "titolo": "Bonus casa 2027: chi ha diritto al 50% e le novità sull'Ecobonus",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSEdCOF9oUnQ4bHFjWW1fa2stZnByc05sVHBVMmUzT2YyTDI5eWRGWjlUd2JWckI1dVozNlVlWGJHYjI1NVRIeER0X2d5U2JhdXoyN2RickplOUtiVlhxVWh3UzlUR0s1VVNJMnJXNTdvV0d6MlN6RS04b0d0ME9kaTNZeTFPU1NsVHEzOGdISW02SmExb0NYcFV2Y1VST0w3TndYMUNYTVc?oc=5",
+      "fonte": "Il Fatto Quotidiano",
+      "data": "2026-11-07T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
+      "titolo": "Bando da 6 milioni in FVG per recuperare immobili e creare alloggi",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRGV0VXRjWnNsaE9scVYxcWtHN3MwTUc3Umh3cUVBMXMzMFhnNTAwVWNPSVJkdFViS3Rmb2dseWt4eDBaQXlIT0hrQVRDbE9tS3NwRUU3RHVPbVRQQW12S2xjZ2VGMlc1SjRaMk1kSjZ4UUIxQWVmOGw3Um41c3lUTlU4VXhCLU5XRS03NXJ2cm1tbm1K?oc=5",
+      "fonte": "Diario FVG",
+      "data": "2026-11-06T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "FVG: approvati i contributi al 70% per FER ed efficientamento edilizio",
@@ -345,12 +385,12 @@
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
-      "titolo": "Ore 16.38 - Bonus casa 2027, detrazioni al 50% per l’abitazione principale e al 36% per gli altri immobili",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZDNwRUMwaUUwR193dm14T3FtQUhKa3ZWTjdoZnREZG01ekc2RzBXbWdMRmJ6eklERGZTcFNVYm0zNTMzMW1FWU9va3ZfbS1YSGpzcTR5WThXem1uNTJFRVZ1dFZRZU9pdV9qVUFacmNBbC14QkZqR3FlNHJWUWFQZnpzRW5JNnl0eFlBazZjOGVGZkJBbmlraEgxal9ndk9vNVB0Z3NMSUI5SU5pRWZIU3BKOHBYSHg5QnVFSlFWcUNzdlByLS1hM1d1UGlvaXcwcGlLUWNHZ0sxTWxYV0RV?oc=5",
-      "fonte": "Fiscal Focus",
+      "titolo": "Ecobonus 2027, saltano sconti e detrazioni al 65% in Manovra: cosa cambia per chi ristruttura",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeXUtYzZlLTJJNkl0NWNYUG5LX19xc0hrV0dCMXpfOUZmaTVnWHVpSnRQMDZ4Zjl4dHppRzZEUzQxLWhaVldDMVBXRkxIbFZHaUhzRm16TkZCM3cxRFVhMXY3Zl9US1pRbEpEaW0zQ3ROTzlQbzBFcnlfRTlUc3FqdmNvZ09WUQ?oc=5",
+      "fonte": "Sky TG24",
       "data": "2026-11-03T08:00:00.000Z",
       "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Legge di bilancio 2027, Fondo garanzia prima casa prorogato a fine 2029",
@@ -361,17 +401,17 @@
       "prima_vista": "2026-12-11T17:13:28.761Z"
     },
     {
+      "titolo": "Case popolari in Carnia e Alto Friuli, pubblicata la graduatoria ATER: come controllare la propria posizione",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT2JQSnh3QXdHeEFjYko5Vmlqdzd0MU42XzVycmV4ZGlwcVU2SEN6MmpBdnFaZk5DTk5ueEQ4c0tEazJQVDFEV1hQc21JN0JvU2dnclZJNkRxUnRDZEYxTVpvQlRsQnFzaFZtVldUSlVkcmRCSnFSaVRIUkQ0UU9FSzN1VFJXcjB6ZEZVV0t3UVhQdnl5dVRSNUp0QWllYTNxcWhMZElrUnNlWVJKaDhFTjd5eU5RcVJybmRmMXRORmdwVjQtT1gxaDRXTlM?oc=5",
+      "fonte": "Diario FVG",
+      "data": "2026-11-02T08:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
       "titolo": "Bonus ristrutturazione, come funziona la proroga al 2027",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONzR0VkRSRmlzZVZURkluZjdwdU8ySXFKcGdBT1J5SC13cmdGWmhoOUV3ZHJMV01fMmxvaERtdjE2Mmtlbm44REEtZ3dFdFZIVE9KYUppSEphUU82U0ZJdFhSMWZuUFZMUFE0STNXQ3JDYVJ4b3VyRzVHNkk4OGtBdDRhbUdrQ01mN1FGUS1PaC1ib1hDZ3dMZGJKVXN6Q1dFSU5fWjdOcjFPX05DZjRHZmlSZXYwVHJ00gG-AUFVX3lxTE1yMHZJejBWLWVjN1hYaFBmaGhUekpOTS1qMUp3c0dTTmJDYXVYUE9pSTNUN3FtNlRoR1JNYkU5RU9oU0NjY1F3V0dlYlhrYVpNZV8yU0w0RW04UWZxYnlWcTVsODdVcldsa3Rka0Jnb0ZIRkczZmdLanBlTUc0aG03Ql9TOWRrVWo3ZU5CNFRTZnZ1TUF1dVQtbWdPTV82TEw1dE9UdXRWUjlWRTJzcmlBcW5rYWE4LUN5U3JDcmc?oc=5",
       "fonte": "Idealista",
-      "data": "2026-11-02T08:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
-    },
-    {
-      "titolo": "Bonus edilizi, un altro anno al 50%: tutto sulla proroga della Legge di Bilancio 2027",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUlFnUE9LaWZsN3Y0TzhITlM1b2NQQU1xaFBNOWFlZE9DRDlxMHAzMi1BRHpROXlKX19NR0xqT0NmdmdDZHJ2RmRESXZwaUliWWtKVEMwTXdjdzI1MktST2FFMXkzdmxidjk4TGFMTU9rMnpDcmhWWkVscVBFUmhybnpoeFFmNFdfaXhaSV9WZGhSaVV5YjFwdWltXzNJVmhlTm1jNGpyUHJ0T29uWXc?oc=5",
-      "fonte": "Ingenio",
       "data": "2026-11-02T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T16:43:49.043Z"
@@ -383,6 +423,14 @@
       "data": "2026-11-02T08:00:00.000Z",
       "tipo": "notizia",
       "prima_vista": "2026-12-11T17:13:28.761Z"
+    },
+    {
+      "titolo": "Casa, salta l’aumento dell’ecobonus al 65%. Ecco la mappa degli sconti 2027",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNckdGS19kUmNlbThTWXNhNlhHeEh2RjZoTG1yb01uN0toYlZwRWRIbDF5WDdQd3d6N1A4d092U05IcHVCN3o3bC16OHl6djFRVzUzczRpVGczTnhIRW9OUUtiT2pESGVnMm1sR0FSZGN0MnhoUzQyeG01X2M4ekpIU28tT0N3dDJ6MEczYUU5RTBUN0JGRklWWWphUk92aC1FZUlHbVpITVZiMTI0bGc?oc=5",
+      "fonte": "Il Sole 24 ORE",
+      "data": "2026-11-01T07:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
     },
     {
       "titolo": "Bonus casa, Ecobonus e bonus mobili: le novità della Manovra 2027",
@@ -417,30 +465,6 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
-      "titolo": "Bonus casa e mobili confermati in Manovra: detrazioni al 50% e al 36% anche nel 2027",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlQ0UkRkQTduaEN0MXJsYTU0WHBsX2tvTlVKbVlEZ2NNdHNET1FxUm92RV9yd0NTTzBGWGZONmVCbTBDNC1VYlllREQ5Q0pNbENDWml4V3pFY095dVc0YlUxTzBXZWdHak12SWYzdngtWWdEZzctUW8wS2FPQ2szX2NhTDJnZl9oTmNtRmhyYTY4QVEtWkFfbnhSUElGMEc2LW5OdzlTdHhxWG5PQUxSTzJQV0g?oc=5",
-      "fonte": "Fanpage",
-      "data": "2026-10-29T07:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T17:02:55.762Z"
-    },
-    {
-      "titolo": "Manovra 2027, bonus casa a regole invariate. Resta l’attesa per l’ecobonus al 65%",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTGI1cXpnSEhFeHphQ054X0dEdTdtbkU3bWZVZDlTV1Zrd0N3azBscHZGaTN5SER4cS1EamlxSkdWc1NDZFJNeUwzZjB4TFowWktveC1GMmJsT0RtRnVCRHRzR1NENm5lWURybFZIUDZTc0NfN1EwSzJlUEZNdlRFajFhSXByRTNVNkE?oc=5",
-      "fonte": "informazionefiscale.it",
-      "data": "2026-10-29T07:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
-    },
-    {
-      "titolo": "Bonus Casa e affitti 2027: che cosa cambia con la Manovra di Bilancio",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWxNMjRTZ3FSaVR5M2dHMUw0UldveFZmRUo4S3NWNXFVc2tMbGt6TkhFY2VjajFWbDhqX2J1LWc5WGIyWU9CMWt2RlpuU2duWUZUU2lNWHA5VE91eW5LSnBlLUtqb1d0cGhYWG5meHB3UnhLM2FmMWhYSU40RlZlTGdFeDkwQnhQWG1JX21fRDdqQnJhQ29KdkZpblg5cEEwSHY0YXB2TUcyNEhIYVVaNHA1VllxLV9OakdpRXJELUpxSF9K?oc=5",
-      "fonte": "Cose di Casa",
-      "data": "2026-10-29T07:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-13T19:53:25.505Z"
-    },
-    {
       "titolo": "Casa: Amirante, partito bando per efficientamento dei condomini",
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQb21ZRi0ydjI0bkxMb3NycmhNYV9lRUlpYjhYa1VqMF9RNms4M1NkSF9tb2RHSGcyRkdJVG9Ja1ZfMFRtY2hGRnlMTHo3a3JDVkQ5cThCNDNpQjlFY3Z0YWM2ZjNUenA2Y3V1ZkhoYWhpT2w5Wmh5V2Q5bW5EV2h6UFR1cEVUbFUzS3UwT3o0bE8ycTJvenhrZlZHdFdXLW1LUjFNSFNyRzBoaUdWSlJKMWpYWmFjWnA3SHdyNTZsb1d1TXlGZEQ4eTJqc0RKNUNSeVNqY2R1dw?oc=5",
       "fonte": "TriestePrima",
@@ -465,6 +489,14 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
+      "titolo": "Legge di bilancio 2027, le novità dai bonus casa alle pensioni fino al taglio dell’Irpef",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelNWYi1wS19vOTRLM3VSWlZCSWNwZmltY3FoenBJMWxERFliTHBIc1BUcGRRU1JWai1OT1M5ckc5SUZTaTZnaHhKTlhWallxZDRKNk9Ua2FWbG9rN1c3WjNQb3NoMFRXY0tBVGVZYUpkNE00TkEzSE10VGlKejFuSGtscHY4REFrT3BMOERadTlfd041Ml9xWWd1UjZqX2RFNUxoR2xKWmVLY3BzX216QWJFeVc1WEtKbzNWel9JT2gtdEhQ?oc=5",
+      "fonte": "Idealista",
+      "data": "2026-10-28T07:00:00.000Z",
+      "tipo": "notizia",
+      "prima_vista": "2026-12-16T15:56:27.969Z"
+    },
+    {
       "titolo": "Manovra 2027, come cambiano i bonus casa: dalle detrazioni agli sconti per gli under 36. E spunta una card per gli anziani",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalZkcGExQnh2T1otcHlYd2FzcmtfWXo0aDQ4c01lS1EzU3hSbGh5S0N5YWZGVmxxS0JBYkxDRThRSTgxdEFIY1RkQnRVeTN0VUx4SUpYcTZrNV9zdFN4NHFLaWdYLTZHanh5Uzdkb0hKRERBQUh3TVBSeWQzXzYzWmRzRGdQbHVuNTYzTEhuSlJ3eTNqcHRGRFJFRmpJeWRxMlRGYkpzVkbSAacBQVVfeXFMT0hFakhSWUtvMlo0Z1EtZndwamNreG5SWUJVeVhvUm5VVkF0VktUWXlFaWtIamZCMUVmdmJtN1lQcnAtWGxuV0tVLUdkT0t2cWZmTU9jbXFLcHBacXVqajVJMkYyZ1N1UTA0N0IydFFIRzdfYUUza3BlaHJQS2JvYTgtUmxkbFJtTGM4SVp4czl3R1ZuRl84bDBpQmdyUEFNb0E4ejZoOXc?oc=5",
       "fonte": "Il Messaggero",
@@ -481,14 +513,6 @@
       "prima_vista": "2026-12-11T16:43:49.043Z"
     },
     {
-      "titolo": "FAQ per CONTRIBUTI EFFICIENTAMENTO CONDOMINI 1. SOGGETTI CHE POSSONO PRESENTARE DOMANDA 1.1. D. Sono proprietario di una unità",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTDZPbnVlNHotNXQzUTA3YTBJM240Q1ZqTzV6LUJaSXVPRnY3MFlqMDJwenF1U0FfM0hxY2dEcTNQY2VJTVgwOERKUE9kY1NiZm1OYUNjWXRZSEdQOEctNHlOQlBiVEJoa2pRZ1pSbzRLRlNyMVd4X1BqMzVoWTk0djhldExHWnJIM2hVNGQwbURIZHlLN0xMcjE4bzliMkVSblpSNXNIOVhLZHFBblFVZzFlYjRXUnEtTVhXa3U1T194NndvSGloYjBB?oc=5",
-      "fonte": "Regione Friuli Venezia Giulia",
-      "data": "2026-10-22T07:00:00.000Z",
-      "tipo": "regione",
-      "prima_vista": "2026-12-11T16:52:58.029Z"
-    },
-    {
       "titolo": "Manovra 2027, bonus casa e cedolare secca al 5%: il governo cerca le coperture",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNT0pxN0Z1M2NEQk9haXJvcVhETXZmMTN0NmNqbmlCRURXdV8tMnE3Z3dyajVwdXNzQkNONTFocllrVUliRVZtdk96VUtfNmdFYWlZMDJtSEtPemdxbklSUXYzSTdlQmZWa2pRMmV1T2ROVHkyYlJSZzRlbEZ2dnhjRGVhOUxqQUEwNnRuMVVFaw?oc=5",
       "fonte": "Sky TG24",
@@ -499,58 +523,26 @@
     {
       "titolo": "IMPRESE. IV COMM: PARERE POSITIVO A BANDO 6 MLN PER RECUPERO EDILIZIO",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWWVsbmFIV3F0X0VnOGQ1VlFaUmNwY2MwZXNMTGlPNU82UTZiQTZwS1hHOWM5WG9oZThtODFCUDlqSXdQQXFzYm5GOC1CNGxMLUh6NUhVeVZUd0xOSUxlcHNJRnFqYkptNzlOa1phTnlEZllDckNGZ2tuY1dFTTZrYmkwVTR2Zl95S1dTVVRqcnc5YnhXb0FsSmNRamlrM3l5?oc=5",
-      "fonte": "Regione Autonoma Friuli Venezia Giulia",
+      "fonte": "Consiglio regionale del Friuli Venezia Giulia",
       "data": "2026-10-21T07:00:00.000Z",
-      "tipo": "regione",
-      "prima_vista": "2026-12-11T16:52:58.029Z"
-    },
-    {
-      "titolo": "Casa: Amirante, via a domande contributi efficientamento condomini",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWlUzWUF0a19tSDFUVmpoTTk1ODh3MDJPQXBsdGxqckJBcHo2Yld1RHlFMVFmYTByc2M5TUpyODdkUDlmZ3g0LVJkb2xJZDd2S1pGb3RWa1R3LVdDNlJfNkI5ejZ6Q2tvRTJTZUthbk9wSWgwdlZLbTRqYmk5ck9Gb1BxRU8weHBGSl8yMEJuQzhnRnRHS29wVktFa0s5RVRha3d1NUNZQmo3eUp4ai1aendMWDBUTnZ3OFpkYmIzaXZ6dkVyM0hwOHhPSUNfenPSAboBQVVfeXFMTTRQOVIwbHBEQmg5OHdQR2lwVXd0NnhJM1lIT08zVzFacV9FWE9ZcGtOaVRxS2huaFBGZTZ2THRMYXZhR2ltVGFhVUpBWVVrNGY5bVFPRzZ0RnkxX25scV9od0tpSmdBLXh2RG5jbUtHY29kMDRtNDVhd2VLNFk2VWJsanllM3NuTkVJb1BUSllRYl9Bd1FLc2c4NVZsWmNhcjVFMmNmanJGLWpzOGNlc3hoM3BzYm9mMVNn?oc=5",
-      "fonte": "Il Gazzettino",
-      "data": "2026-10-17T07:00:00.000Z",
       "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
-    },
-    {
-      "titolo": "Contributi FVG per l’efficientamento dei condomìni: domande dal 19 ottobre",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR1hGN3B6eDd1WEZHeTRnUjFoVk5IQjdvR0NvdzhsLXlTNGl3WDU4UU5fOXhnX1JNam1XeFVIS2xkX0dlYUs4MjRJT1Y5U3dNd3lQeUMxajlGWkJNbDJJTmRwY0Qxa1BVUmJHOFJLSm9vS2N0YnUwOU9lY0hyb2p4cmpYWQ?oc=5",
-      "fonte": "Diario FVG",
-      "data": "2026-10-17T07:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T17:13:28.761Z"
-    },
-    {
-      "titolo": "Bonus edilizi 2027, il Governo indica le risorse ma non anticipa le detrazioni",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlJEaGcxOExGU251d2w4UldaWjRyaElqSGtzYjZiYUpnRWpWeldaRzc2Q3BlaFIxS3J4X0lfZUJwRTh3VUdaNHBwY0tGeVIwTnFZcXhfcFNmY3ExbjljWVZhaTBuRXduS2Y5eG1rS0RUQ3VxcEUtVUQ0WVA5RGRZa1hFTXc5Mk0xaUhZUFlUallPc3VZZGJOc2Z3eEp2VXdHWlFyc3pkX0ZjcEFZTk9WcEx3NU4xOTFvOWk40gHAAUFVX3lxTE5HLWJJeHVDcVEyTkdvUlV3aEVwVkNpZ1k2TElNOWhzRHF3Z191bmlIMkx1SEJXYXUwQW5icXU3MXZGd29VM3V6d1pMMl9razZONlZSVmJ3eVJWOW1naHNjb1dyb0JGTDVscmdEaU9wYmcwMm5jN1BOOU5nX1h2VjBKUU42bkRHVDZ5cERoWXVzRTdvekRvRTByeXJ6U0k5RzZKRXhfYUQzeFJCMFNCM3l5UVlOMFJpdjdpci1jbWNQRw?oc=5",
-      "fonte": "Edilportale",
-      "data": "2026-10-16T07:00:00.000Z",
-      "tipo": "notizia",
-      "prima_vista": "2026-12-11T16:43:49.043Z"
-    },
-    {
-      "titolo": "Contributi ai Comuni per interventi di ristrutturazione di immobili da utilizzare per finalità culturali",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaXNydEZFTmk1WWRfeDJBRUJDczJJUEpxbk44d3BDaDNfZVllYmZKNUpSbXF1TmZiaFlvSHBmQkdlWGdocHI1UU5GM0diQzIyNFptRnAtYy1PeVItQktFbHpiLXR2QjREckdNQ1ZzcG4ydXBLNVBtbEVpSDE3bTRkOXNnN0VWYVpsNUlsUHVNb2Q?oc=5",
-      "fonte": "Regione Autonoma Friuli Venezia Giulia",
-      "data": "2026-07-01T11:54:35.000Z",
-      "tipo": "regione",
       "prima_vista": "2026-12-11T16:52:58.029Z"
     }
   ],
   "pagine": {
     "https://www.agenziaentrate.gov.it/portale/web/guest/aree-tematiche/casa/agevolazioni": {
       "hash": "6f46508853d5447b",
-      "controllata": "2026-12-13T19:53:25.505Z",
+      "controllata": "2026-12-16T15:56:27.969Z",
       "cambiata_il": null
     },
     "https://www.efficienzaenergetica.enea.it/detrazioni-fiscali.html": {
       "hash": "10aa162dc39c2205",
-      "controllata": "2026-12-13T19:53:25.505Z",
+      "controllata": "2026-12-16T15:56:27.969Z",
       "cambiata_il": null
     },
     "https://www.consap.it/fondo-prima-casa/": {
       "hash": "490f9e5aa34b0e04",
-      "controllata": "2026-12-13T19:53:25.505Z",
+      "controllata": "2026-12-16T15:56:27.969Z",
       "cambiata_il": null
     }
   }
